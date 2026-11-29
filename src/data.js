@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-11-28T15:02:12.644Z
+// Fichier généré automatiquement le 2026-11-29T15:01:33.136Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "3:02:12 PM 11/28/2026";
+export const lastUpdate = "3:01:33 PM 11/29/2026";
 
 export const sources = [
     {
@@ -172,6 +172,78 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "nXW8Zz1JANU",
+        "videoId": "nXW8Zz1JANU",
+        "title": "Arrête de demander à Claude d'humaniser ton texte !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=nXW8Zz1JANU",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Arrête de demander à Claude d'humaniser ton texte !...",
+        "isShort": false
+    },
+    {
+        "id": "lxr83KRhi1c",
+        "videoId": "lxr83KRhi1c",
+        "title": "La plus grosse percée en maths ? #actu",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=lxr83KRhi1c",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : La plus grosse percée en maths ? #actu...",
+        "isShort": false
+    },
+    {
+        "id": "d8PAgriAB6w",
+        "videoId": "d8PAgriAB6w",
+        "title": "Si je repartais de zéro en 2027 #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=d8PAgriAB6w",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Si je repartais de zéro en 2027 #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "ItW4wtVDdkY",
+        "videoId": "ItW4wtVDdkY",
+        "title": "6 outils gratuits pour Claude Code et Codex #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=ItW4wtVDdkY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : 6 outils gratuits pour Claude Code et Codex #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "98UX7QH28Uo",
+        "videoId": "98UX7QH28Uo",
+        "title": "Ton IA pilote tous tes logiciels, même sans API #claudecode #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=98UX7QH28Uo",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Ton IA pilote tous tes logiciels, même sans API #claudecode #ia...",
+        "isShort": false
+    },
+    {
+        "id": "yRyz8EFh944",
+        "videoId": "yRyz8EFh944",
+        "title": "Modeles IA internes avancés : et si on ne les sortait pas ?",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=yRyz8EFh944",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Modeles IA internes avancés : et si on ne les sortait pas ?...",
+        "isShort": false
+    },
+    {
         "id": "zAZrV7edGRU",
         "videoId": "zAZrV7edGRU",
         "title": "Inkling mini 3 : le modèle qui boucle #actu",
@@ -182,6 +254,42 @@ export const allVideos = [
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : Inkling mini 3 : le modèle qui boucle #actu...",
         "isShort": false
+    },
+    {
+        "id": "3skKtN9_KRw",
+        "videoId": "3skKtN9_KRw",
+        "title": "Google DeepMind vient de réaliser l’impensable (AlphaGenome 2)",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-11-28",
+        "url": "https://www.youtube.com/watch?v=3skKtN9_KRw",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : Google DeepMind vient de réaliser l’impensable (AlphaGenome 2)...",
+        "isShort": false
+    },
+    {
+        "id": "7Px6kYRuHPg",
+        "videoId": "7Px6kYRuHPg",
+        "title": "Celui qui installe cet employé IA, ça peut être toi #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-11-28",
+        "url": "https://www.youtube.com/watch?v=7Px6kYRuHPg",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Celui qui installe cet employé IA, ça peut être toi #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "b-7M0e4u-M0",
+        "videoId": "b-7M0e4u-M0",
+        "title": "J'ai créé un jeu vidéo pour mon pote #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-11-28",
+        "url": "https://www.youtube.com/watch?v=b-7M0e4u-M0",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : J'ai créé un jeu vidéo pour mon pote #Shorts...",
+        "isShort": true
     },
     {
         "id": "I3-7X4bGNPA",
@@ -196,6 +304,18 @@ export const allVideos = [
         "isShort": true
     },
     {
+        "id": "b7euRWmCv-E",
+        "videoId": "b7euRWmCv-E",
+        "title": "Des IA gratuites chaque jour dans Claude Code #claudecode #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-11-28",
+        "url": "https://www.youtube.com/watch?v=b7euRWmCv-E",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Des IA gratuites chaque jour dans Claude Code #claudecode #ia...",
+        "isShort": false
+    },
+    {
         "id": "RJVwnyJ4jTE",
         "videoId": "RJVwnyJ4jTE",
         "title": "Tier list des 10 nouveaux agents IA #claudecode #agentsia",
@@ -205,6 +325,30 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=RJVwnyJ4jTE",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Tier list des 10 nouveaux agents IA #claudecode #agentsia...",
+        "isShort": false
+    },
+    {
+        "id": "YZ-NZ7an16I",
+        "videoId": "YZ-NZ7an16I",
+        "title": "NOD de n8n : votre collab IA ultime ! Mieux que Hermes et OpenClaw ?",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-11-28",
+        "url": "https://www.youtube.com/watch?v=YZ-NZ7an16I",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : NOD de n8n : votre collab IA ultime ! Mieux que Hermes et OpenClaw ?...",
+        "isShort": false
+    },
+    {
+        "id": "avGJ67vKcRQ",
+        "videoId": "avGJ67vKcRQ",
+        "title": "Groot 2 de NVidia, le modèle qui révolutionne le cerveau des robots",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-11-28",
+        "url": "https://www.youtube.com/watch?v=avGJ67vKcRQ",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Groot 2 de NVidia, le modèle qui révolutionne le cerveau des robots...",
         "isShort": false
     },
     {
@@ -246,13 +390,13 @@ export const allVideos = [
     {
         "id": "XBn5aJPq6RU",
         "videoId": "XBn5aJPq6RU",
-        "title": "Claude a-t-il résolu l'hypothèse de Riemann ?",
+        "title": "Hypothèse de Riemann : Claude a trouvé, mais il y a un problème",
         "author": "Nerdy Kings",
         "source": "@NerdyKings",
         "date": "2026-11-27",
         "url": "https://www.youtube.com/watch?v=XBn5aJPq6RU",
         "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Claude a-t-il résolu l'hypothèse de Riemann ?...",
+        "summary": "Nouveauté de Nerdy Kings : Hypothèse de Riemann : Claude a trouvé, mais il y a un problème...",
         "isShort": false
     },
     {
@@ -378,13 +522,13 @@ export const allVideos = [
     {
         "id": "11DyoditVmU",
         "videoId": "11DyoditVmU",
-        "title": "Arrête de répéter tes prompts. Créer des Skills comme le top 1% !",
+        "title": "J'ai créé +200 Skills. Voici ce que personne ne dit !",
         "author": "Elliott Pierret",
         "source": "@elliottpierret",
         "date": "2026-11-26",
         "url": "https://www.youtube.com/watch?v=11DyoditVmU",
         "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Arrête de répéter tes prompts. Créer des Skills comme le top 1% !...",
+        "summary": "Nouveauté de Elliott Pierret : J'ai créé +200 Skills. Voici ce que personne ne dit !...",
         "isShort": false
     },
     {
@@ -760,42 +904,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "sy69u5jhiRU",
-        "videoId": "sy69u5jhiRU",
-        "title": "Publier partout avec Blotato #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=sy69u5jhiRU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Publier partout avec Blotato #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "G5U6ahNX8S0",
-        "videoId": "G5U6ahNX8S0",
-        "title": "Ces vieux jeux revivent grâce à Claude #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=G5U6ahNX8S0",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Ces vieux jeux revivent grâce à Claude #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "zXxotnwF54E",
-        "videoId": "zXxotnwF54E",
-        "title": "Le script écrit par Claude avec des recherches web #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=zXxotnwF54E",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Le script écrit par Claude avec des recherches web #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "kw9En-R64JM",
         "videoId": "kw9En-R64JM",
         "title": "GPT-6.2 Astra : record ou fiasco ?",
@@ -805,30 +913,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=kw9En-R64JM",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : GPT-6.2 Astra : record ou fiasco ?...",
-        "isShort": false
-    },
-    {
-        "id": "MYVQ19hAqWk",
-        "videoId": "MYVQ19hAqWk",
-        "title": "IA : Comprendre la puissance du Harnais",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=MYVQ19hAqWk",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : IA : Comprendre la puissance du Harnais...",
-        "isShort": false
-    },
-    {
-        "id": "Z3h7AHWW9no",
-        "videoId": "Z3h7AHWW9no",
-        "title": "Gemini 4 Neon : le piège du prix",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=Z3h7AHWW9no",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Gemini 4 Neon : le piège du prix...",
         "isShort": false
     },
     {
@@ -889,18 +973,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=kMIBqLAaQQ4",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : 25 façons d'utiliser Claude qui vont changer votre vie...",
-        "isShort": false
-    },
-    {
-        "id": "ZduisWJpkxE",
-        "videoId": "ZduisWJpkxE",
-        "title": "Anthropic : record fou en Bourse",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-23",
-        "url": "https://www.youtube.com/watch?v=ZduisWJpkxE",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Anthropic : record fou en Bourse...",
         "isShort": false
     },
     {
@@ -1288,18 +1360,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "eIbmcfCw-Yk",
-        "videoId": "eIbmcfCw-Yk",
-        "title": "Gamma 5 est disponible !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-16",
-        "url": "https://www.youtube.com/watch?v=eIbmcfCw-Yk",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Gamma 5 est disponible !...",
-        "isShort": false
-    },
-    {
         "id": "P1ciDsrNWYY",
         "videoId": "P1ciDsrNWYY",
         "title": "J’ai visité une usine d’IA en Chine 🇨🇳",
@@ -1429,18 +1489,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=HToELB4N2ms",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : L’IA peut vraiment réécrire une autre IA ? #actu...",
-        "isShort": false
-    },
-    {
-        "id": "iKpy628vy3k",
-        "videoId": "iKpy628vy3k",
-        "title": "Pourquoi la bulle IA a explosé ? #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-14",
-        "url": "https://www.youtube.com/watch?v=iKpy628vy3k",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Pourquoi la bulle IA a explosé ? #actu...",
         "isShort": false
     },
     {
@@ -1576,18 +1624,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "KZDWU_2p8eo",
-        "videoId": "KZDWU_2p8eo",
-        "title": "Copier le marketing de n’importe quelle application avec Claude Code et cet outil caché…",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-13",
-        "url": "https://www.youtube.com/watch?v=KZDWU_2p8eo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Copier le marketing de n’importe quelle application avec Claude Code et cet outil caché…...",
-        "isShort": false
-    },
-    {
         "id": "DG8wUtLntDs",
         "videoId": "DG8wUtLntDs",
         "title": "Claude : Créer ta première équipe d'Agents IA en 30 min ! (sans coder)",
@@ -1645,18 +1681,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=-Y9jcGqbYos",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : L'erreur à ne pas faire sur Claude IA ! #claude #claudeia #claudecode...",
-        "isShort": false
-    },
-    {
-        "id": "qXSRAFU08RM",
-        "videoId": "qXSRAFU08RM",
-        "title": "Vercel a sorti un outil qui permet de prendre le contrôle de ton Ordinateur",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=qXSRAFU08RM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Vercel a sorti un outil qui permet de prendre le contrôle de ton Ordinateur...",
         "isShort": false
     },
     {
@@ -1753,30 +1777,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=nJ4xb-36xlQ",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : Claude Fable 5.2 vient de sortir : il peut gérer 1000 agents IA #claude #claudecode #claudefable...",
-        "isShort": false
-    },
-    {
-        "id": "Diuo9SW5_tw",
-        "videoId": "Diuo9SW5_tw",
-        "title": "Arrête de faire tourner Claude Code sur ton ordinateur et fais le plutôt tourner sur un serveur",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-11",
-        "url": "https://www.youtube.com/watch?v=Diuo9SW5_tw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Arrête de faire tourner Claude Code sur ton ordinateur et fais le plutôt tourner sur un serveur...",
-        "isShort": false
-    },
-    {
-        "id": "gwYn3LJG3mg",
-        "videoId": "gwYn3LJG3mg",
-        "title": "Weight-Space Programming : une révolution pour l'IA?",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-10",
-        "url": "https://www.youtube.com/watch?v=gwYn3LJG3mg",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Weight-Space Programming : une révolution pour l'IA?...",
         "isShort": false
     },
     {
@@ -2317,30 +2317,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=78rB0-oNvX0",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Hugo Buisson : J'ai fusionné Higgsfield API et Hermes (c'est fou)...",
-        "isShort": false
-    },
-    {
-        "id": "qodttLA1WXs",
-        "videoId": "qodttLA1WXs",
-        "title": "Claude Sonnet 5.5 est sorti: quand l’utiliser ?",
-        "author": "Julien Sanson",
-        "source": "@JulienSnsn",
-        "date": "2026-09-29",
-        "url": "https://www.youtube.com/watch?v=qodttLA1WXs",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Julien Sanson : Claude Sonnet 5.5 est sorti: quand l’utiliser ?...",
-        "isShort": false
-    },
-    {
-        "id": "VI0FCySkw9A",
-        "videoId": "VI0FCySkw9A",
-        "title": "Voici comment j'ai rendu Hermes 10X plus puissant (vraiment)",
-        "author": "Hugo Buisson",
-        "source": "@Hugo_Buisson",
-        "date": "2026-09-29",
-        "url": "https://www.youtube.com/watch?v=VI0FCySkw9A",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Hugo Buisson : Voici comment j'ai rendu Hermes 10X plus puissant (vraiment)...",
         "isShort": false
     }
 ];
