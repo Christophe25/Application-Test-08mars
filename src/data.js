@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-11-29T15:01:33.136Z
+// Fichier généré automatiquement le 2026-11-30T18:15:03.636Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "3:01:33 PM 11/29/2026";
+export const lastUpdate = "6:15:03 PM 11/30/2026";
 
 export const sources = [
     {
@@ -172,6 +172,126 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "TRngjRxeYZk",
+        "videoId": "TRngjRxeYZk",
+        "title": "Arrête de glisser tes PDF dans Claude !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=TRngjRxeYZk",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Arrête de glisser tes PDF dans Claude !...",
+        "isShort": false
+    },
+    {
+        "id": "BvyeRMQmOLM",
+        "videoId": "BvyeRMQmOLM",
+        "title": "Comment créer un Jeu COMPLET avec l'IA en 2027 (c'est choquant)",
+        "author": "Yassine Sdiri",
+        "source": "@yassine-sdiri",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=BvyeRMQmOLM",
+        "category": "Business & Monétisation IA",
+        "summary": "Nouveauté de Yassine Sdiri : Comment créer un Jeu COMPLET avec l'IA en 2027 (c'est choquant)...",
+        "isShort": false
+    },
+    {
+        "id": "zVPCGAei2sM",
+        "videoId": "zVPCGAei2sM",
+        "title": "Jeveration : un modèle pour générer des images #actu",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=zVPCGAei2sM",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Jeveration : un modèle pour générer des images #actu...",
+        "isShort": false
+    },
+    {
+        "id": "F8AGhyU1gMo",
+        "videoId": "F8AGhyU1gMo",
+        "title": "Ce soir minuit, le Club IA VIP repasse à 700 € #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=F8AGhyU1gMo",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ce soir minuit, le Club IA VIP repasse à 700 € #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "OkNAi28pvKM",
+        "videoId": "OkNAi28pvKM",
+        "title": "Une question à ChatGPT = une bouteille d'eau ? J'ai tout vérifié",
+        "author": "Ludovic Nédélec",
+        "source": "@LudovicNedelec",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=OkNAi28pvKM",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Ludovic Nédélec : Une question à ChatGPT = une bouteille d'eau ? J'ai tout vérifié...",
+        "isShort": false
+    },
+    {
+        "id": "_jaXxh0xFHU",
+        "videoId": "_jaXxh0xFHU",
+        "title": "Le remplacement par l'IA est-il encore un choix ?",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=_jaXxh0xFHU",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Le remplacement par l'IA est-il encore un choix ?...",
+        "isShort": false
+    },
+    {
+        "id": "BkqXPNMAy2w",
+        "videoId": "BkqXPNMAy2w",
+        "title": "Le remplacement par l'IA est-il encore un choix ? + Comprendre les Orchestrateurs IA",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=BkqXPNMAy2w",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Le remplacement par l'IA est-il encore un choix ? + Comprendre les Orchestrateurs IA...",
+        "isShort": false
+    },
+    {
+        "id": "qk55p3rwxOQ",
+        "videoId": "qk55p3rwxOQ",
+        "title": "1000 datacenters dans l'espace !",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=qk55p3rwxOQ",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : 1000 datacenters dans l'espace !...",
+        "isShort": false
+    },
+    {
+        "id": "qQQSRSrLTlI",
+        "videoId": "qQQSRSrLTlI",
+        "title": "CLAUDE CODE sur un VPS en 9 min !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=qQQSRSrLTlI",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE CODE sur un VPS en 9 min !...",
+        "isShort": false
+    },
+    {
+        "id": "797ecx7ubug",
+        "videoId": "797ecx7ubug",
+        "title": "Ce Skill transforme Claude en un meilleur codeur !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=797ecx7ubug",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Ce Skill transforme Claude en un meilleur codeur !...",
+        "isShort": false
+    },
+    {
         "id": "nXW8Zz1JANU",
         "videoId": "nXW8Zz1JANU",
         "title": "Arrête de demander à Claude d'humaniser ton texte !",
@@ -181,6 +301,18 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=nXW8Zz1JANU",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Henri · ExplorIA : Arrête de demander à Claude d'humaniser ton texte !...",
+        "isShort": false
+    },
+    {
+        "id": "uCK24cAakAY",
+        "videoId": "uCK24cAakAY",
+        "title": "Comment donner une (vraie) mémoire à son IA ?",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=uCK24cAakAY",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Comment donner une (vraie) mémoire à son IA ?...",
         "isShort": false
     },
     {
@@ -196,6 +328,42 @@ export const allVideos = [
         "isShort": false
     },
     {
+        "id": "WrN-8ctiZEI",
+        "videoId": "WrN-8ctiZEI",
+        "title": "Atoms Race Mode : J’ai testé 4 modèles IA pour créer le MÊME site web",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=WrN-8ctiZEI",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : Atoms Race Mode : J’ai testé 4 modèles IA pour créer le MÊME site web...",
+        "isShort": false
+    },
+    {
+        "id": "j7m7EaKr9sQ",
+        "videoId": "j7m7EaKr9sQ",
+        "title": "De zéro à 5 clients sans un seul appel à froid #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=j7m7EaKr9sQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : De zéro à 5 clients sans un seul appel à froid #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "PO8Azoy6Q0k",
+        "videoId": "PO8Azoy6Q0k",
+        "title": "Claude marque tout ce que vous générez #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=PO8Azoy6Q0k",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Claude marque tout ce que vous générez #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "d8PAgriAB6w",
         "videoId": "d8PAgriAB6w",
         "title": "Si je repartais de zéro en 2027 #Shorts",
@@ -206,6 +374,18 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Si je repartais de zéro en 2027 #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "GNn4lM-74QY",
+        "videoId": "GNn4lM-74QY",
+        "title": "J'ai Construit mon Propre JARVIS avec Claude Code (il m'appelle) !",
+        "author": "Aurélien Fagioli",
+        "source": "@AurelienAutomatisation",
+        "date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=GNn4lM-74QY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Aurélien Fagioli : J'ai Construit mon Propre JARVIS avec Claude Code (il m'appelle) !...",
+        "isShort": false
     },
     {
         "id": "ItW4wtVDdkY",
@@ -736,30 +916,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "uH4L8zb_T4E",
-        "videoId": "uH4L8zb_T4E",
-        "title": "J'ai recréé un jeu vidéo entier avec Claude (en moins de 24h) !",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=uH4L8zb_T4E",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : J'ai recréé un jeu vidéo entier avec Claude (en moins de 24h) !...",
-        "isShort": false
-    },
-    {
-        "id": "g63rCnLgzC4",
-        "videoId": "g63rCnLgzC4",
-        "title": "Tes GPTs s'arrêtent le 11 décembre #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=g63rCnLgzC4",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Tes GPTs s'arrêtent le 11 décembre #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "5yXFN39CrYc",
         "videoId": "5yXFN39CrYc",
         "title": "Bien utiliser les Claude Artéfacts en 28 minutes (Tuto Complet)",
@@ -820,30 +976,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "HexUSYqBKPU",
-        "videoId": "HexUSYqBKPU",
-        "title": "Jensen is back, la Super-Intelligence aussi ! L'actu IA est dingue + Interview Robotique !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=HexUSYqBKPU",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Jensen is back, la Super-Intelligence aussi ! L'actu IA est dingue + Interview Robotique !...",
-        "isShort": false
-    },
-    {
-        "id": "rAWp7z5aEHU",
-        "videoId": "rAWp7z5aEHU",
-        "title": "Genie 4 : l’IA crée des mondes",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=rAWp7z5aEHU",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Genie 4 : l’IA crée des mondes...",
-        "isShort": false
-    },
-    {
         "id": "bZKvzmgGCnk",
         "videoId": "bZKvzmgGCnk",
         "title": "Claude vient de lancer une mise à jour énorme !",
@@ -889,30 +1021,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=jWZcEjRs9ZA",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Les séries drama 100 % IA font des millions de vues...",
-        "isShort": false
-    },
-    {
-        "id": "esRoY1NnKvA",
-        "videoId": "esRoY1NnKvA",
-        "title": "Mon équipe de collègues IA #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=esRoY1NnKvA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Mon équipe de collègues IA #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "kw9En-R64JM",
-        "videoId": "kw9En-R64JM",
-        "title": "GPT-6.2 Astra : record ou fiasco ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=kw9En-R64JM",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : GPT-6.2 Astra : record ou fiasco ?...",
         "isShort": false
     },
     {
@@ -1120,30 +1228,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "h0JqkVsYm7o",
-        "videoId": "h0JqkVsYm7o",
-        "title": "Maintenant Claude peut entrer dans tes réunions !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-20",
-        "url": "https://www.youtube.com/watch?v=h0JqkVsYm7o",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Maintenant Claude peut entrer dans tes réunions !...",
-        "isShort": false
-    },
-    {
-        "id": "u5Loma35hjc",
-        "videoId": "u5Loma35hjc",
-        "title": "Claude est nul en montage vidéo !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-19",
-        "url": "https://www.youtube.com/watch?v=u5Loma35hjc",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude est nul en montage vidéo !...",
-        "isShort": false
-    },
-    {
         "id": "3R0QaSfyh0g",
         "videoId": "3R0QaSfyh0g",
         "title": "3 Nouveautés incroyables dans Copilot !",
@@ -1225,18 +1309,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ygqWbi-zHfo",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Simon Music : Le plan machiavélique de Claude pour DOMINER l'économie....",
-        "isShort": false
-    },
-    {
-        "id": "O_YrirV6w24",
-        "videoId": "O_YrirV6w24",
-        "title": "Claude peut tester ton idée de business avant que tu ne dépense de l’argent !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-18",
-        "url": "https://www.youtube.com/watch?v=O_YrirV6w24",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude peut tester ton idée de business avant que tu ne dépense de l’argent !...",
         "isShort": false
     },
     {
@@ -1444,18 +1516,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "F7lH35QHJJk",
-        "videoId": "F7lH35QHJJk",
-        "title": "L’impact des data centers sur les élections 🇺🇸 #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-15",
-        "url": "https://www.youtube.com/watch?v=F7lH35QHJJk",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : L’impact des data centers sur les élections 🇺🇸 #actu...",
-        "isShort": false
-    },
-    {
         "id": "YedWjyw_yAI",
         "videoId": "YedWjyw_yAI",
         "title": "Enregistre tes réunions sans bot et récupère tes tâches (gratuit)",
@@ -1477,18 +1537,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=-bDYZKlmc5k",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : Des espions chinois pour copier une machine IA  #intelligenceartificielle #outilsia #ia...",
-        "isShort": false
-    },
-    {
-        "id": "HToELB4N2ms",
-        "videoId": "HToELB4N2ms",
-        "title": "L’IA peut vraiment réécrire une autre IA ? #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-14",
-        "url": "https://www.youtube.com/watch?v=HToELB4N2ms",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : L’IA peut vraiment réécrire une autre IA ? #actu...",
         "isShort": false
     },
     {
@@ -1717,18 +1765,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=3EgUhjI1QH8",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Google apprend aux IA à DORMIR pour devenir plus intelligentes...",
-        "isShort": false
-    },
-    {
-        "id": "0Ea3tbNwgYM",
-        "videoId": "0Ea3tbNwgYM",
-        "title": "La fin des tokens ? Une nouvelle architecture pourrait changer l’IA",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-11",
-        "url": "https://www.youtube.com/watch?v=0Ea3tbNwgYM",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : La fin des tokens ? Une nouvelle architecture pourrait changer l’IA...",
         "isShort": false
     },
     {
@@ -2178,13 +2214,13 @@ export const allVideos = [
     {
         "id": "louRH8iFt5g",
         "videoId": "louRH8iFt5g",
-        "title": "Une journée de travail avec Microsoft Copilot (tuto complet 2026)",
+        "title": "Une journée de travail avec Microsoft Copilot (tuto complet 2027)",
         "author": "Ludovic Nédélec",
         "source": "@LudovicNedelec",
         "date": "2026-10-12",
         "url": "https://www.youtube.com/watch?v=louRH8iFt5g",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Une journée de travail avec Microsoft Copilot (tuto complet 2026)...",
+        "summary": "Nouveauté de Ludovic Nédélec : Une journée de travail avec Microsoft Copilot (tuto complet 2027)...",
         "isShort": false
     },
     {
@@ -2262,13 +2298,13 @@ export const allVideos = [
     {
         "id": "7OA4DTV55wA",
         "videoId": "7OA4DTV55wA",
-        "title": "9 outils IA création de contenu : Tous mes outils pour 2026",
+        "title": "9 outils IA création de contenu : Tous mes outils pour 2027",
         "author": "Ludovic Nédélec",
         "source": "@LudovicNedelec",
         "date": "2026-10-05",
         "url": "https://www.youtube.com/watch?v=7OA4DTV55wA",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : 9 outils IA création de contenu : Tous mes outils pour 2026...",
+        "summary": "Nouveauté de Ludovic Nédélec : 9 outils IA création de contenu : Tous mes outils pour 2027...",
         "isShort": false
     },
     {
@@ -2305,18 +2341,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=5Z6OLjTg1uo",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Julien Sanson : J'ai testé Claude Opus 5.5 pour le montage vidéo (C'est INCROYABLE)...",
-        "isShort": false
-    },
-    {
-        "id": "78rB0-oNvX0",
-        "videoId": "78rB0-oNvX0",
-        "title": "J'ai fusionné Higgsfield API et Hermes (c'est fou)",
-        "author": "Hugo Buisson",
-        "source": "@Hugo_Buisson",
-        "date": "2026-09-30",
-        "url": "https://www.youtube.com/watch?v=78rB0-oNvX0",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Hugo Buisson : J'ai fusionné Higgsfield API et Hermes (c'est fou)...",
         "isShort": false
     }
 ];
