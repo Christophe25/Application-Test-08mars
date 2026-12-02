@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-11-30T18:15:03.636Z
+// Fichier généré automatiquement le 2026-12-02T01:05:18.050Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "6:15:03 PM 11/30/2026";
+export const lastUpdate = "1:05:18 AM 12/2/2026";
 
 export const sources = [
     {
@@ -172,6 +172,138 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "9mFP0NbWonU",
+        "videoId": "9mFP0NbWonU",
+        "title": "Arrête de prompter Claude !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=9mFP0NbWonU",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Arrête de prompter Claude !...",
+        "isShort": false
+    },
+    {
+        "id": "-GMiVwQNP-U",
+        "videoId": "-GMiVwQNP-U",
+        "title": "Une photo + un audio = une vidéo #actu",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=-GMiVwQNP-U",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Une photo + un audio = une vidéo #actu...",
+        "isShort": false
+    },
+    {
+        "id": "cAIsJaQQQe4",
+        "videoId": "cAIsJaQQQe4",
+        "title": "L'auto-édition des poids : une nouvelle étape pour les LLM",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=cAIsJaQQQe4",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : L'auto-édition des poids : une nouvelle étape pour les LLM...",
+        "isShort": false
+    },
+    {
+        "id": "UOU2XKKY3xY",
+        "videoId": "UOU2XKKY3xY",
+        "title": "Claude + un skill = un vrai monteur vidéo (3 MÉTHODES)",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=UOU2XKKY3xY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Claude + un skill = un vrai monteur vidéo (3 MÉTHODES)...",
+        "isShort": false
+    },
+    {
+        "id": "_VTvWl-TaI0",
+        "videoId": "_VTvWl-TaI0",
+        "title": "Combien m'a coûté cette vidéo montée par Claude ?",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=_VTvWl-TaI0",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Combien m'a coûté cette vidéo montée par Claude ?...",
+        "isShort": false
+    },
+    {
+        "id": "2V-pObH9FoU",
+        "videoId": "2V-pObH9FoU",
+        "title": "Une IA privée sur ton téléphone, gratuite et sans internet #ia #android",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=2V-pObH9FoU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Une IA privée sur ton téléphone, gratuite et sans internet #ia #android...",
+        "isShort": false
+    },
+    {
+        "id": "odg_V2YjDsE",
+        "videoId": "odg_V2YjDsE",
+        "title": "Les 10 nouveautés Claude de novembre #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=odg_V2YjDsE",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Les 10 nouveautés Claude de novembre #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "yAz5id3szAo",
+        "videoId": "yAz5id3szAo",
+        "title": "L’IA échappe déjà au contrôle",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=yAz5id3szAo",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : L’IA échappe déjà au contrôle...",
+        "isShort": false
+    },
+    {
+        "id": "R8NAIkLUu0U",
+        "videoId": "R8NAIkLUu0U",
+        "title": "Comprendre les Orchestrateurs IA : qui décide quelle IA travaille pour vous ?",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=R8NAIkLUu0U",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Comprendre les Orchestrateurs IA : qui décide quelle IA travaille pour vous ?...",
+        "isShort": false
+    },
+    {
+        "id": "GJbiev_wjCw",
+        "videoId": "GJbiev_wjCw",
+        "title": "SAP : l’IA menace 10 000 postes",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=GJbiev_wjCw",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : SAP : l’IA menace 10 000 postes...",
+        "isShort": false
+    },
+    {
+        "id": "Nr70aYBm2F0",
+        "videoId": "Nr70aYBm2F0",
+        "title": "Anthropic te paye 5000€ par semaine grâce à leur programme !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=Nr70aYBm2F0",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Anthropic te paye 5000€ par semaine grâce à leur programme !...",
+        "isShort": false
+    },
+    {
         "id": "TRngjRxeYZk",
         "videoId": "TRngjRxeYZk",
         "title": "Arrête de glisser tes PDF dans Claude !",
@@ -208,6 +340,18 @@ export const allVideos = [
         "isShort": false
     },
     {
+        "id": "sBUyjcEs6Iw",
+        "videoId": "sBUyjcEs6Iw",
+        "title": "Les MCP comme tu les utilises, c'est terminé #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=sBUyjcEs6Iw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Les MCP comme tu les utilises, c'est terminé #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "F8AGhyU1gMo",
         "videoId": "F8AGhyU1gMo",
         "title": "Ce soir minuit, le Club IA VIP repasse à 700 € #Shorts",
@@ -229,6 +373,18 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=OkNAi28pvKM",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Une question à ChatGPT = une bouteille d'eau ? J'ai tout vérifié...",
+        "isShort": false
+    },
+    {
+        "id": "r8SMKZ2Ex1E",
+        "videoId": "r8SMKZ2Ex1E",
+        "title": "Claude : sabotage ou sécurité ?",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=r8SMKZ2Ex1E",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Claude : sabotage ou sécurité ?...",
         "isShort": false
     },
     {
@@ -808,30 +964,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "hja7FUgCMhU",
-        "videoId": "hja7FUgCMhU",
-        "title": "Robots et IA : ce qu'ils savent vraiment faire, vu du fond des mers",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-26",
-        "url": "https://www.youtube.com/watch?v=hja7FUgCMhU",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Robots et IA : ce qu'ils savent vraiment faire, vu du fond des mers...",
-        "isShort": false
-    },
-    {
-        "id": "8hRyZvgP4-o",
-        "videoId": "8hRyZvgP4-o",
-        "title": "La Super-Intelligence arrive ? L'IA mathématicienne indique que oui.",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-26",
-        "url": "https://www.youtube.com/watch?v=8hRyZvgP4-o",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : La Super-Intelligence arrive ? L'IA mathématicienne indique que oui....",
-        "isShort": false
-    },
-    {
         "id": "unv8LUwImcs",
         "videoId": "unv8LUwImcs",
         "title": "Claude Ship vient de sortir (la fin des développeurs ?)",
@@ -904,18 +1036,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "rlNlLiSpEPE",
-        "videoId": "rlNlLiSpEPE",
-        "title": "Site vibe-codé : les 20 failles à vérifier #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=rlNlLiSpEPE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Site vibe-codé : les 20 failles à vérifier #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "5yXFN39CrYc",
         "videoId": "5yXFN39CrYc",
         "title": "Bien utiliser les Claude Artéfacts en 28 minutes (Tuto Complet)",
@@ -949,30 +1069,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=I0JzuwwJnKk",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Ton appli codée avec l'IA, version designer (Unslop + Claude Code)...",
-        "isShort": false
-    },
-    {
-        "id": "rZd6pl7qqr4",
-        "videoId": "rZd6pl7qqr4",
-        "title": "Jensen Huang est de retour et ça raconte beaucoup sur la tech US",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=rZd6pl7qqr4",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Jensen Huang est de retour et ça raconte beaucoup sur la tech US...",
-        "isShort": false
-    },
-    {
-        "id": "udvi2dMXExg",
-        "videoId": "udvi2dMXExg",
-        "title": "Jensen is back, la Super-Intelligence aussi ! L'actu IA est dingue",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=udvi2dMXExg",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Jensen is back, la Super-Intelligence aussi ! L'actu IA est dingue...",
         "isShort": false
     },
     {
@@ -1146,13 +1242,13 @@ export const allVideos = [
     {
         "id": "t8kRDYn_RNA",
         "videoId": "t8kRDYn_RNA",
-        "title": "La mort d'Internet (1983 - 2027)",
+        "title": "Repose en Paix, Internet. (1983 - 2027)",
         "author": "Ludo Salenne",
         "source": "@LudovicSalenne",
         "date": "2026-11-22",
         "url": "https://www.youtube.com/watch?v=t8kRDYn_RNA",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Ludo Salenne : La mort d'Internet (1983 - 2027)...",
+        "summary": "Nouveauté de Ludo Salenne : Repose en Paix, Internet. (1983 - 2027)...",
         "isShort": false
     },
     {
@@ -1201,30 +1297,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=Oh10qPECSrA",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Clipper les streams GTA 6 gratuitement avec Claude Code...",
-        "isShort": false
-    },
-    {
-        "id": "2at-25OUbNE",
-        "videoId": "2at-25OUbNE",
-        "title": "Claude ajoute un filigrane sur tes textes !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-20",
-        "url": "https://www.youtube.com/watch?v=2at-25OUbNE",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude ajoute un filigrane sur tes textes !...",
-        "isShort": false
-    },
-    {
-        "id": "-Zh-5D7YIOM",
-        "videoId": "-Zh-5D7YIOM",
-        "title": "CLAUDE Artifacts : ça change TOUT",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-20",
-        "url": "https://www.youtube.com/watch?v=-Zh-5D7YIOM",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE Artifacts : ça change TOUT...",
         "isShort": false
     },
     {
@@ -1444,18 +1516,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "-4HedF8f1Do",
-        "videoId": "-4HedF8f1Do",
-        "title": "Les modèles open source en retard ? #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-16",
-        "url": "https://www.youtube.com/watch?v=-4HedF8f1Do",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Les modèles open source en retard ? #actu...",
-        "isShort": false
-    },
-    {
         "id": "C7_ZzeSTxI4",
         "videoId": "C7_ZzeSTxI4",
         "title": "Google DeepMind vient de franchir une nouvelle étape avec l'IA",
@@ -1648,30 +1708,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "3sBbYUBl8ZY",
-        "videoId": "3sBbYUBl8ZY",
-        "title": "N’utilise pas Claude Code et Codex uniquement pour Coder",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-13",
-        "url": "https://www.youtube.com/watch?v=3sBbYUBl8ZY",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : N’utilise pas Claude Code et Codex uniquement pour Coder...",
-        "isShort": false
-    },
-    {
-        "id": "TTYHW9W97u8",
-        "videoId": "TTYHW9W97u8",
-        "title": "Comment faire des shorts viraux avec l'IA (Claude + Higgsfield)",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-13",
-        "url": "https://www.youtube.com/watch?v=TTYHW9W97u8",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Comment faire des shorts viraux avec l'IA (Claude + Higgsfield)...",
-        "isShort": false
-    },
-    {
         "id": "DG8wUtLntDs",
         "videoId": "DG8wUtLntDs",
         "title": "Claude : Créer ta première équipe d'Agents IA en 30 min ! (sans coder)",
@@ -1753,42 +1789,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=2HOLG0YxDDs",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : 5 compétences à connaitre dans l'IA !...",
-        "isShort": false
-    },
-    {
-        "id": "3EgUhjI1QH8",
-        "videoId": "3EgUhjI1QH8",
-        "title": "Google apprend aux IA à DORMIR pour devenir plus intelligentes",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-11",
-        "url": "https://www.youtube.com/watch?v=3EgUhjI1QH8",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Google apprend aux IA à DORMIR pour devenir plus intelligentes...",
-        "isShort": false
-    },
-    {
-        "id": "x-7Q7AdzFDY",
-        "videoId": "x-7Q7AdzFDY",
-        "title": "Claude Fable 5.2 : TEST du modèle le + PUISSANT (SANS PITIÉ)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-11",
-        "url": "https://www.youtube.com/watch?v=x-7Q7AdzFDY",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Claude Fable 5.2 : TEST du modèle le + PUISSANT (SANS PITIÉ)...",
-        "isShort": false
-    },
-    {
-        "id": "P5YNfmympN8",
-        "videoId": "P5YNfmympN8",
-        "title": "Zelda Ocarina of Time tourne déjà sur PC",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-11",
-        "url": "https://www.youtube.com/watch?v=P5YNfmympN8",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Zelda Ocarina of Time tourne déjà sur PC...",
         "isShort": false
     },
     {
