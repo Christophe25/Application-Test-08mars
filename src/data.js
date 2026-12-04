@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-03T06:09:44.641Z
+// Fichier généré automatiquement le 2026-12-04T14:18:52.205Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "6:09:44 AM 12/3/2026";
+export const lastUpdate = "2:18:52 PM 12/4/2026";
 
 export const sources = [
     {
@@ -172,6 +172,150 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "IUHRVsD31sQ",
+        "videoId": "IUHRVsD31sQ",
+        "title": "J'ai donné un numéro WhatsApp à Claude et c'est fou...",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=IUHRVsD31sQ",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : J'ai donné un numéro WhatsApp à Claude et c'est fou......",
+        "isShort": false
+    },
+    {
+        "id": "hfD5sRZaUIA",
+        "videoId": "hfD5sRZaUIA",
+        "title": "Le plus grand perdant de la bulle de l’IA #actu",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=hfD5sRZaUIA",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Le plus grand perdant de la bulle de l’IA #actu...",
+        "isShort": false
+    },
+    {
+        "id": "u9Sw8ii2bTE",
+        "videoId": "u9Sw8ii2bTE",
+        "title": "Les Dots d'OpenAI sont là... et c'est loin d'être le plus dingue + OpenAI Dots expliqué",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=u9Sw8ii2bTE",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Les Dots d'OpenAI sont là... et c'est loin d'être le plus dingue + OpenAI Dots expliqué...",
+        "isShort": false
+    },
+    {
+        "id": "rJBc0EjHTPc",
+        "videoId": "rJBc0EjHTPc",
+        "title": "ChatGPT devra signer ses réponses",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=rJBc0EjHTPc",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : ChatGPT devra signer ses réponses...",
+        "isShort": false
+    },
+    {
+        "id": "yZkZuo7vTY0",
+        "videoId": "yZkZuo7vTY0",
+        "title": "Les MCP sont morts ?",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=yZkZuo7vTY0",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Les MCP sont morts ?...",
+        "isShort": false
+    },
+    {
+        "id": "Nvg2cndEvyU",
+        "videoId": "Nvg2cndEvyU",
+        "title": "5 Agents IA Qui Vont Changer Votre Vie en 2027",
+        "author": "Yassine Sdiri",
+        "source": "@yassine-sdiri",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=Nvg2cndEvyU",
+        "category": "Business & Monétisation IA",
+        "summary": "Nouveauté de Yassine Sdiri : 5 Agents IA Qui Vont Changer Votre Vie en 2027...",
+        "isShort": false
+    },
+    {
+        "id": "PcsksN6owdQ",
+        "videoId": "PcsksN6owdQ",
+        "title": "Laisse une IA piloter ton iPhone, gratuitement",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=PcsksN6owdQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Laisse une IA piloter ton iPhone, gratuitement...",
+        "isShort": false
+    },
+    {
+        "id": "591bQswhNVE",
+        "videoId": "591bQswhNVE",
+        "title": "J'ai testé les 10 meilleurs et pires usages de Claude Code au quotidien",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=591bQswhNVE",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : J'ai testé les 10 meilleurs et pires usages de Claude Code au quotidien...",
+        "isShort": false
+    },
+    {
+        "id": "78CsfHYxyOs",
+        "videoId": "78CsfHYxyOs",
+        "title": "Tes limites Claude Code durent plus longtemps avec ces plugins #claudecode #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=78CsfHYxyOs",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Tes limites Claude Code durent plus longtemps avec ces plugins #claudecode #ia...",
+        "isShort": false
+    },
+    {
+        "id": "TJ5ZaE_Y_Yg",
+        "videoId": "TJ5ZaE_Y_Yg",
+        "title": "Cette IA a contourné le chiffrement",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=TJ5ZaE_Y_Yg",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Cette IA a contourné le chiffrement...",
+        "isShort": false
+    },
+    {
+        "id": "YKYmo4dvEIs",
+        "videoId": "YKYmo4dvEIs",
+        "title": "OpenAI veut brider le QI de l’IA",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=YKYmo4dvEIs",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : OpenAI veut brider le QI de l’IA...",
+        "isShort": false
+    },
+    {
+        "id": "ahntnqopfTk",
+        "videoId": "ahntnqopfTk",
+        "title": "Surcotée ou vraie chance : Les coulisses de la French Tech",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=ahntnqopfTk",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Surcotée ou vraie chance : Les coulisses de la French Tech...",
+        "isShort": false
+    },
+    {
         "id": "9DndD57Glqg",
         "videoId": "9DndD57Glqg",
         "title": "Pourquoi ta limite Claude Code part aussi vite ?",
@@ -198,13 +342,13 @@ export const allVideos = [
     {
         "id": "ze3nSlhLeDQ",
         "videoId": "ze3nSlhLeDQ",
-        "title": "Le vrai problème de GPT-6.2 Astra (actu IA)",
+        "title": "2027 : notre dernière année normale ? (actu IA)",
         "author": "Eliott Meunier",
         "source": "@EliottMeunier",
         "date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=ze3nSlhLeDQ",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Le vrai problème de GPT-6.2 Astra (actu IA)...",
+        "summary": "Nouveauté de Eliott Meunier : 2027 : notre dernière année normale ? (actu IA)...",
         "isShort": false
     },
     {
@@ -532,18 +676,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "qk55p3rwxOQ",
-        "videoId": "qk55p3rwxOQ",
-        "title": "1000 datacenters dans l'espace !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=qk55p3rwxOQ",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : 1000 datacenters dans l'espace !...",
-        "isShort": false
-    },
-    {
         "id": "qQQSRSrLTlI",
         "videoId": "qQQSRSrLTlI",
         "title": "CLAUDE CODE sur un VPS en 9 min !",
@@ -688,18 +820,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "yRyz8EFh944",
-        "videoId": "yRyz8EFh944",
-        "title": "Modeles IA internes avancés : et si on ne les sortait pas ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=yRyz8EFh944",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Modeles IA internes avancés : et si on ne les sortait pas ?...",
-        "isShort": false
-    },
-    {
         "id": "zAZrV7edGRU",
         "videoId": "zAZrV7edGRU",
         "title": "Inkling mini 3 : le modèle qui boucle #actu",
@@ -781,30 +901,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=RJVwnyJ4jTE",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Tier list des 10 nouveaux agents IA #claudecode #agentsia...",
-        "isShort": false
-    },
-    {
-        "id": "YZ-NZ7an16I",
-        "videoId": "YZ-NZ7an16I",
-        "title": "NOD de n8n : votre collab IA ultime ! Mieux que Hermes et OpenClaw ?",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=YZ-NZ7an16I",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : NOD de n8n : votre collab IA ultime ! Mieux que Hermes et OpenClaw ?...",
-        "isShort": false
-    },
-    {
-        "id": "avGJ67vKcRQ",
-        "videoId": "avGJ67vKcRQ",
-        "title": "Groot 2 de NVidia, le modèle qui révolutionne le cerveau des robots",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=avGJ67vKcRQ",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Groot 2 de NVidia, le modèle qui révolutionne le cerveau des robots...",
         "isShort": false
     },
     {
@@ -902,18 +998,6 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Sellbird s'installe en une phrase dans Claude Code #Shorts...",
         "isShort": true
-    },
-    {
-        "id": "d_ipyw3f53I",
-        "videoId": "d_ipyw3f53I",
-        "title": "Claude permet de transformer un artefact en app !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=d_ipyw3f53I",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Claude permet de transformer un artefact en app !...",
-        "isShort": false
     },
     {
         "id": "zkXA-q7qW6E",
@@ -1110,13 +1194,13 @@ export const allVideos = [
     {
         "id": "5yXFN39CrYc",
         "videoId": "5yXFN39CrYc",
-        "title": "Bien utiliser les Claude Artéfacts en 28 minutes (Tuto Complet)",
+        "title": "Comment créer TOUS vos documents avec Claude IA ? (Tuto Claude Artéfacts)",
         "author": "Ludo Salenne",
         "source": "@LudovicSalenne",
         "date": "2026-11-25",
         "url": "https://www.youtube.com/watch?v=5yXFN39CrYc",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Ludo Salenne : Bien utiliser les Claude Artéfacts en 28 minutes (Tuto Complet)...",
+        "summary": "Nouveauté de Ludo Salenne : Comment créer TOUS vos documents avec Claude IA ? (Tuto Claude Artéfacts)...",
         "isShort": false
     },
     {
@@ -1156,18 +1240,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "T9QYyMeiF8k",
-        "videoId": "T9QYyMeiF8k",
-        "title": "6 skills qui transforment Claude en Studio d’animation !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=T9QYyMeiF8k",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : 6 skills qui transforment Claude en Studio d’animation !...",
-        "isShort": false
-    },
-    {
         "id": "BJ0pX_RqneY",
         "videoId": "BJ0pX_RqneY",
         "title": "Olares One : ce MONSTRE fait tourner mes agents IA en local",
@@ -1189,18 +1261,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=jWZcEjRs9ZA",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Les séries drama 100 % IA font des millions de vues...",
-        "isShort": false
-    },
-    {
-        "id": "WQrXCDuQamA",
-        "videoId": "WQrXCDuQamA",
-        "title": "CLAUDE Meetings : tout comprendre en 9 min",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-23",
-        "url": "https://www.youtube.com/watch?v=WQrXCDuQamA",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE Meetings : tout comprendre en 9 min...",
         "isShort": false
     },
     {
@@ -1444,18 +1504,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "Hu5_Z6yEhKE",
-        "videoId": "Hu5_Z6yEhKE",
-        "title": "n8n explose la concurrence avec son agent (actu IA)",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-18",
-        "url": "https://www.youtube.com/watch?v=Hu5_Z6yEhKE",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : n8n explose la concurrence avec son agent (actu IA)...",
-        "isShort": false
-    },
-    {
         "id": "nD7fqMqkL9M",
         "videoId": "nD7fqMqkL9M",
         "title": "La fin de la censure IA ?",
@@ -1482,13 +1530,13 @@ export const allVideos = [
     {
         "id": "Zm4dSBNG0Vs",
         "videoId": "Zm4dSBNG0Vs",
-        "title": "J'ai laissé Claude Fable 5.2 CRÉER une FORMATION de A à Z",
+        "title": "J'ai laissé l’IA Claude créer une formation de A à Z (elle a TOUT fait)",
         "author": "Ludo Salenne",
         "source": "@LudovicSalenne",
         "date": "2026-11-18",
         "url": "https://www.youtube.com/watch?v=Zm4dSBNG0Vs",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Ludo Salenne : J'ai laissé Claude Fable 5.2 CRÉER une FORMATION de A à Z...",
+        "summary": "Nouveauté de Ludo Salenne : J'ai laissé l’IA Claude créer une formation de A à Z (elle a TOUT fait)...",
         "isShort": false
     },
     {
@@ -1561,18 +1609,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=C7_ZzeSTxI4",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Google DeepMind vient de franchir une nouvelle étape avec l'IA...",
-        "isShort": false
-    },
-    {
-        "id": "HNbohLFSrrQ",
-        "videoId": "HNbohLFSrrQ",
-        "title": "10 Cas incroyables de Claude Fable 5.2 !",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-16",
-        "url": "https://www.youtube.com/watch?v=HNbohLFSrrQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : 10 Cas incroyables de Claude Fable 5.2 !...",
         "isShort": false
     },
     {
@@ -1657,18 +1693,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=dm5hczmpDJw",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : Prouvé scientifiquement ? Le piège à connaître ! #arnaque #ia #intelligenceartificielle...",
-        "isShort": false
-    },
-    {
-        "id": "Q6axXz-YOcY",
-        "videoId": "Q6axXz-YOcY",
-        "title": "Ne laisse jamais Claude Code coder  sans ces règles !",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-14",
-        "url": "https://www.youtube.com/watch?v=Q6axXz-YOcY",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Ne laisse jamais Claude Code coder  sans ces règles !...",
         "isShort": false
     },
     {
@@ -1765,18 +1789,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=zYfNpbfQjwU",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Le Weight-Space programming !...",
-        "isShort": false
-    },
-    {
-        "id": "Jr42AfjRwQM",
-        "videoId": "Jr42AfjRwQM",
-        "title": "Convertis n'importe quel fichier avec une touche (gratuit, 100 % local)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=Jr42AfjRwQM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Convertis n'importe quel fichier avec une touche (gratuit, 100 % local)...",
         "isShort": false
     },
     {
@@ -2317,42 +2329,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=7OA4DTV55wA",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : 9 outils IA création de contenu : Tous mes outils pour 2027...",
-        "isShort": false
-    },
-    {
-        "id": "g68Rxhg-W1s",
-        "videoId": "g68Rxhg-W1s",
-        "title": "38 millions de vues en quelques jours : la nouvelle IA qui affole toute l'industrie",
-        "author": "Yassine Sdiri",
-        "source": "@yassine-sdiri",
-        "date": "2026-10-04",
-        "url": "https://www.youtube.com/watch?v=g68Rxhg-W1s",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Yassine Sdiri : 38 millions de vues en quelques jours : la nouvelle IA qui affole toute l'industrie...",
-        "isShort": false
-    },
-    {
-        "id": "IN6UpK4_xwM",
-        "videoId": "IN6UpK4_xwM",
-        "title": "OPUS 5 5 est trop fort en MOTION DESIGN (je te montre comment)",
-        "author": "Julien Sanson",
-        "source": "@JulienSnsn",
-        "date": "2026-10-04",
-        "url": "https://www.youtube.com/watch?v=IN6UpK4_xwM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Julien Sanson : OPUS 5 5 est trop fort en MOTION DESIGN (je te montre comment)...",
-        "isShort": false
-    },
-    {
-        "id": "5Z6OLjTg1uo",
-        "videoId": "5Z6OLjTg1uo",
-        "title": "J'ai testé Claude Opus 5.5 pour le montage vidéo (C'est INCROYABLE)",
-        "author": "Julien Sanson",
-        "source": "@JulienSnsn",
-        "date": "2026-10-04",
-        "url": "https://www.youtube.com/watch?v=5Z6OLjTg1uo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Julien Sanson : J'ai testé Claude Opus 5.5 pour le montage vidéo (C'est INCROYABLE)...",
         "isShort": false
     }
 ];
