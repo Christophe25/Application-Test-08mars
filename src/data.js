@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-07T18:21:12.571Z
+// Fichier généré automatiquement le 2026-12-08T17:39:10.369Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "6:21:12 PM 12/7/2026";
+export const lastUpdate = "5:39:10 PM 12/8/2026";
 
 export const sources = [
     {
@@ -172,15 +172,147 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "agCIABRdfdU",
+        "videoId": "agCIABRdfdU",
+        "title": "Tu peux maintenant utiliser Claude Code sans payer un seul token !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=agCIABRdfdU",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Tu peux maintenant utiliser Claude Code sans payer un seul token !...",
+        "isShort": false
+    },
+    {
+        "id": "Q5_qrvXjLo8",
+        "videoId": "Q5_qrvXjLo8",
+        "title": "Les Skills : le guide pour aller plus vite !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=Q5_qrvXjLo8",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Les Skills : le guide pour aller plus vite !...",
+        "isShort": false
+    },
+    {
+        "id": "NHnMkBuflXc",
+        "videoId": "NHnMkBuflXc",
+        "title": "Google DeepMind montre le véritable potentiel de l’IA",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=NHnMkBuflXc",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : Google DeepMind montre le véritable potentiel de l’IA...",
+        "isShort": false
+    },
+    {
+        "id": "ul6GYUSNgIM",
+        "videoId": "ul6GYUSNgIM",
+        "title": "Créer de la 3D SANS logiciel avec Claude (tuto complet, 3 exemples)",
+        "author": "Louis Graffeuil",
+        "source": "@LouisGraffeuil",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=ul6GYUSNgIM",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Louis Graffeuil : Créer de la 3D SANS logiciel avec Claude (tuto complet, 3 exemples)...",
+        "isShort": false
+    },
+    {
+        "id": "yxEpGHR2hVs",
+        "videoId": "yxEpGHR2hVs",
+        "title": "Six IA chinoises gratuites, dont une bloquée en France #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=yxEpGHR2hVs",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Six IA chinoises gratuites, dont une bloquée en France #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "cicSHrDtmQ4",
+        "videoId": "cicSHrDtmQ4",
+        "title": "Kev, l'IA gratuite qui décide en une demi-seconde #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=cicSHrDtmQ4",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Kev, l'IA gratuite qui décide en une demi-seconde #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "UUuB12US1Is",
+        "videoId": "UUuB12US1Is",
+        "title": "Claude signe tout ce qu’il écrit",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=UUuB12US1Is",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Claude signe tout ce qu’il écrit...",
+        "isShort": false
+    },
+    {
+        "id": "ND0vH8cfi4M",
+        "videoId": "ND0vH8cfi4M",
+        "title": "Google devient votre agent IA",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=ND0vH8cfi4M",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Google devient votre agent IA...",
+        "isShort": false
+    },
+    {
+        "id": "0NlYZU1wDKY",
+        "videoId": "0NlYZU1wDKY",
+        "title": "La mémoire de votre IA : RAG, second cerveau, qu'est-ce qui marche ?",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=0NlYZU1wDKY",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : La mémoire de votre IA : RAG, second cerveau, qu'est-ce qui marche ?...",
+        "isShort": false
+    },
+    {
+        "id": "ukC4-osw01Q",
+        "videoId": "ukC4-osw01Q",
+        "title": "OpenAI fait trembler la bulle IA",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-08",
+        "url": "https://www.youtube.com/watch?v=ukC4-osw01Q",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : OpenAI fait trembler la bulle IA...",
+        "isShort": false
+    },
+    {
+        "id": "sQmzLbHh_Vo",
+        "videoId": "sQmzLbHh_Vo",
+        "title": "Claude vient de tuer des dizaines de startups !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-07",
+        "url": "https://www.youtube.com/watch?v=sQmzLbHh_Vo",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Claude vient de tuer des dizaines de startups !...",
+        "isShort": false
+    },
+    {
         "id": "lcsXp_etYsU",
         "videoId": "lcsXp_etYsU",
-        "title": "1 semaine dans ma vie d’entrepreneur à Hong Kong",
+        "title": "La vie d’un entrepreneur de 22 ans à Hong Kong | Episode 1",
         "author": "Eliott Meunier",
         "source": "@EliottMeunier",
         "date": "2026-12-07",
         "url": "https://www.youtube.com/watch?v=lcsXp_etYsU",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : 1 semaine dans ma vie d’entrepreneur à Hong Kong...",
+        "summary": "Nouveauté de Eliott Meunier : La vie d’un entrepreneur de 22 ans à Hong Kong | Episode 1...",
         "isShort": false
     },
     {
@@ -664,18 +796,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "ahntnqopfTk",
-        "videoId": "ahntnqopfTk",
-        "title": "Surcotée ou vraie chance : Les coulisses de la French Tech",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=ahntnqopfTk",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Surcotée ou vraie chance : Les coulisses de la French Tech...",
-        "isShort": false
-    },
-    {
         "id": "9DndD57Glqg",
         "videoId": "9DndD57Glqg",
         "title": "Pourquoi ta limite Claude Code part aussi vite ?",
@@ -745,30 +865,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=evuQBEQP3wA",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Les 25 meilleurs plugins gratuits pour Claude Code #claudecode #ia...",
-        "isShort": false
-    },
-    {
-        "id": "a6_K6GHCeAg",
-        "videoId": "a6_K6GHCeAg",
-        "title": "Pourquoi Anthropic freine l’IA",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=a6_K6GHCeAg",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Pourquoi Anthropic freine l’IA...",
-        "isShort": false
-    },
-    {
-        "id": "dQZegF9gWj8",
-        "videoId": "dQZegF9gWj8",
-        "title": "Ca y est, l'IA se met en Pause ! Le moment est fou",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=dQZegF9gWj8",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Ca y est, l'IA se met en Pause ! Le moment est fou...",
         "isShort": false
     },
     {
@@ -1240,42 +1336,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "LFd_U9MlwRU",
-        "videoId": "LFd_U9MlwRU",
-        "title": "Les ingénieurs d'Anthropic ont arrêté de créer un agent par tâche #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=LFd_U9MlwRU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Les ingénieurs d'Anthropic ont arrêté de créer un agent par tâche #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "IKLESPNelAk",
-        "videoId": "IKLESPNelAk",
-        "title": "Sellbird s'installe en une phrase dans Claude Code #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=IKLESPNelAk",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Sellbird s'installe en une phrase dans Claude Code #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "zkXA-q7qW6E",
-        "videoId": "zkXA-q7qW6E",
-        "title": "Crée des vidéos INCROYABLES avec CLAUDE (Guide complet)",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-26",
-        "url": "https://www.youtube.com/watch?v=zkXA-q7qW6E",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Crée des vidéos INCROYABLES avec CLAUDE (Guide complet)...",
-        "isShort": false
-    },
-    {
         "id": "11DyoditVmU",
         "videoId": "11DyoditVmU",
         "title": "J'ai créé +200 Skills. Voici ce que personne ne dit !",
@@ -1324,18 +1384,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "bYKneV95KY0",
-        "videoId": "bYKneV95KY0",
-        "title": "1 200 IA d'OpenAI se sont parlé en secret #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-26",
-        "url": "https://www.youtube.com/watch?v=bYKneV95KY0",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : 1 200 IA d'OpenAI se sont parlé en secret #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "oaKyaiNEgaM",
         "videoId": "oaKyaiNEgaM",
         "title": "Claude + Obsidian : Le Tuto COMPLET pour créer votre Second Cerveau",
@@ -1369,18 +1417,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=unv8LUwImcs",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Simon Music : Claude Ship vient de sortir (la fin des développeurs ?)...",
-        "isShort": false
-    },
-    {
-        "id": "lgZZAlelCBc",
-        "videoId": "lgZZAlelCBc",
-        "title": "Claude a fait ce que NotebookLM n’a jamais réussi à faire !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=lgZZAlelCBc",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude a fait ce que NotebookLM n’a jamais réussi à faire !...",
         "isShort": false
     },
     {
@@ -1792,18 +1828,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "Ar_O7NeM93Y",
-        "videoId": "Ar_O7NeM93Y",
-        "title": "Abacus AI : La FIN des abonnements IA ?",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-13",
-        "url": "https://www.youtube.com/watch?v=Ar_O7NeM93Y",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Abacus AI : La FIN des abonnements IA ?...",
-        "isShort": false
-    },
-    {
         "id": "t3jS0Af12a8",
         "videoId": "t3jS0Af12a8",
         "title": "La Chute du Patron de Nvidia (Jensen Huang)",
@@ -2209,18 +2233,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=lvadUitdsA4",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Yassine Sdiri : Personne ne se rend compte de ce que les dirigeants IA préparent...",
-        "isShort": false
-    },
-    {
-        "id": "nHltw9WtwAQ",
-        "videoId": "nHltw9WtwAQ",
-        "title": "Utiliser ChatGPT comme les PRO en 30 minutes !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-10-16",
-        "url": "https://www.youtube.com/watch?v=nHltw9WtwAQ",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Utiliser ChatGPT comme les PRO en 30 minutes !...",
         "isShort": false
     },
     {
