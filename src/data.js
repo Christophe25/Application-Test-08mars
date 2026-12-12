@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-11T22:51:36.516Z
+// Fichier généré automatiquement le 2026-12-12T21:32:58.441Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "10:51:36 PM 12/11/2026";
+export const lastUpdate = "9:32:58 PM 12/12/2026";
 
 export const sources = [
     {
@@ -171,6 +171,126 @@ export const themes = [
 ];
 
 export const allVideos = [
+    {
+        "id": "kmcJc9GLEJI",
+        "videoId": "kmcJc9GLEJI",
+        "title": "Avant de reposer une seule question à Claude, fais ces 5 réglages !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=kmcJc9GLEJI",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Avant de reposer une seule question à Claude, fais ces 5 réglages !...",
+        "isShort": false
+    },
+    {
+        "id": "j6DYvSg5qUA",
+        "videoId": "j6DYvSg5qUA",
+        "title": "Tu n’as plus besoin de payer une centaine d’euros des clé API !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=j6DYvSg5qUA",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Tu n’as plus besoin de payer une centaine d’euros des clé API !...",
+        "isShort": false
+    },
+    {
+        "id": "ubEt43SOYzw",
+        "videoId": "ubEt43SOYzw",
+        "title": "AirDrop entre ton iPhone et ton PC Windows, gratuitement",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=ubEt43SOYzw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : AirDrop entre ton iPhone et ton PC Windows, gratuitement...",
+        "isShort": false
+    },
+    {
+        "id": "bvdl5B3egqY",
+        "videoId": "bvdl5B3egqY",
+        "title": "Rush brut vs monté par Claude Opus 5.5",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=bvdl5B3egqY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Rush brut vs monté par Claude Opus 5.5...",
+        "isShort": false
+    },
+    {
+        "id": "tJiwfsfaJ_8",
+        "videoId": "tJiwfsfaJ_8",
+        "title": "Brancher Claude à ta chaîne YouTube #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=tJiwfsfaJ_8",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Brancher Claude à ta chaîne YouTube #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "HIZhyBFZBOw",
+        "videoId": "HIZhyBFZBOw",
+        "title": "1,17 million de tokens juste pour lister ses outils #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=HIZhyBFZBOw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : 1,17 million de tokens juste pour lister ses outils #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "58_Z0tqMft8",
+        "videoId": "58_Z0tqMft8",
+        "title": "Copier le montage de n'importe quel créateur avec Claude Code #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=58_Z0tqMft8",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Copier le montage de n'importe quel créateur avec Claude Code #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "6l0oTR5SQQU",
+        "videoId": "6l0oTR5SQQU",
+        "title": "On épluche Nano Banana 3 !",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=6l0oTR5SQQU",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : On épluche Nano Banana 3 !...",
+        "isShort": false
+    },
+    {
+        "id": "KmKNL-zcsj0",
+        "videoId": "KmKNL-zcsj0",
+        "title": "Google donne un compte à l’IA",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-12",
+        "url": "https://www.youtube.com/watch?v=KmKNL-zcsj0",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Google donne un compte à l’IA...",
+        "isShort": false
+    },
+    {
+        "id": "QDyy0wjzfao",
+        "videoId": "QDyy0wjzfao",
+        "title": "Ce skill Claude est indispensable !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-11",
+        "url": "https://www.youtube.com/watch?v=QDyy0wjzfao",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Ce skill Claude est indispensable !...",
+        "isShort": false
+    },
     {
         "id": "AuQOOYUKjRk",
         "videoId": "AuQOOYUKjRk",
@@ -760,18 +880,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "ukC4-osw01Q",
-        "videoId": "ukC4-osw01Q",
-        "title": "OpenAI fait trembler la bulle IA",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=ukC4-osw01Q",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : OpenAI fait trembler la bulle IA...",
-        "isShort": false
-    },
-    {
         "id": "sQmzLbHh_Vo",
         "videoId": "sQmzLbHh_Vo",
         "title": "Claude vient de tuer des dizaines de startups !",
@@ -853,18 +961,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=91p1LOKX3s4",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Nouveau Claude : les quelques réglages qui font l'essentiel du travail...",
-        "isShort": false
-    },
-    {
-        "id": "K_oUIjowRo4",
-        "videoId": "K_oUIjowRo4",
-        "title": "Google fixe une DATE, même la NSA a peur de l'IA !",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-07",
-        "url": "https://www.youtube.com/watch?v=K_oUIjowRo4",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Google fixe une DATE, même la NSA a peur de l'IA !...",
         "isShort": false
     },
     {
@@ -1300,30 +1396,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "Nr70aYBm2F0",
-        "videoId": "Nr70aYBm2F0",
-        "title": "Anthropic te paye 5000€ par semaine grâce à leur programme !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=Nr70aYBm2F0",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Anthropic te paye 5000€ par semaine grâce à leur programme !...",
-        "isShort": false
-    },
-    {
-        "id": "TRngjRxeYZk",
-        "videoId": "TRngjRxeYZk",
-        "title": "Arrête de glisser tes PDF dans Claude !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=TRngjRxeYZk",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Arrête de glisser tes PDF dans Claude !...",
-        "isShort": false
-    },
-    {
         "id": "BvyeRMQmOLM",
         "videoId": "BvyeRMQmOLM",
         "title": "Comment créer un Jeu COMPLET avec l'IA en 2027 (c'est choquant)",
@@ -1360,18 +1432,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "F8AGhyU1gMo",
-        "videoId": "F8AGhyU1gMo",
-        "title": "Ce soir minuit, le Club IA VIP repasse à 700 € #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=F8AGhyU1gMo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Ce soir minuit, le Club IA VIP repasse à 700 € #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "OkNAi28pvKM",
         "videoId": "OkNAi28pvKM",
         "title": "Mon IA consomme moins que mon frigo (les vrais chiffres)",
@@ -1381,18 +1441,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=OkNAi28pvKM",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Mon IA consomme moins que mon frigo (les vrais chiffres)...",
-        "isShort": false
-    },
-    {
-        "id": "qQQSRSrLTlI",
-        "videoId": "qQQSRSrLTlI",
-        "title": "CLAUDE CODE sur un VPS en 9 min !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=qQQSRSrLTlI",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE CODE sur un VPS en 9 min !...",
         "isShort": false
     },
     {
@@ -1432,18 +1480,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "j7m7EaKr9sQ",
-        "videoId": "j7m7EaKr9sQ",
-        "title": "De zéro à 5 clients sans un seul appel à froid #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=j7m7EaKr9sQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : De zéro à 5 clients sans un seul appel à froid #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "GNn4lM-74QY",
         "videoId": "GNn4lM-74QY",
         "title": "J'ai Construit mon Propre JARVIS avec Claude Code (il m'appelle) !",
@@ -1465,18 +1501,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ItW4wtVDdkY",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : 6 outils gratuits pour Claude Code et Codex #claude #ia...",
-        "isShort": false
-    },
-    {
-        "id": "98UX7QH28Uo",
-        "videoId": "98UX7QH28Uo",
-        "title": "Ton IA pilote tous tes logiciels, même sans API #claudecode #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=98UX7QH28Uo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Ton IA pilote tous tes logiciels, même sans API #claudecode #ia...",
         "isShort": false
     },
     {
@@ -1624,18 +1648,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "lMWgY01M_rU",
-        "videoId": "lMWgY01M_rU",
-        "title": "1025 Pokémon dans un jeu Game Boy Advance (Pokémon Gen 3 Evolved)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=lMWgY01M_rU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : 1025 Pokémon dans un jeu Game Boy Advance (Pokémon Gen 3 Evolved)...",
-        "isShort": false
-    },
-    {
         "id": "5yXFN39CrYc",
         "videoId": "5yXFN39CrYc",
         "title": "Comment créer TOUS vos documents avec Claude IA ? (Tuto Claude Artéfacts)",
@@ -1657,18 +1669,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=BJ0pX_RqneY",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Olares One : ce MONSTRE fait tourner mes agents IA en local...",
-        "isShort": false
-    },
-    {
-        "id": "jWZcEjRs9ZA",
-        "videoId": "jWZcEjRs9ZA",
-        "title": "Les séries drama 100 % IA font des millions de vues",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=jWZcEjRs9ZA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Les séries drama 100 % IA font des millions de vues...",
         "isShort": false
     },
     {
@@ -2305,18 +2305,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=kanRpV5BR4M",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Jonas Ekanbo : Créer des Shorts Viraux en 1 Clic avec l'IA | Devenir Viral sur les Réseaux Sociaux avec cette IA...",
-        "isShort": false
-    },
-    {
-        "id": "louRH8iFt5g",
-        "videoId": "louRH8iFt5g",
-        "title": "Une journée de travail avec Microsoft Copilot (tuto complet 2027)",
-        "author": "Ludovic Nédélec",
-        "source": "@LudovicNedelec",
-        "date": "2026-10-12",
-        "url": "https://www.youtube.com/watch?v=louRH8iFt5g",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Une journée de travail avec Microsoft Copilot (tuto complet 2027)...",
         "isShort": false
     }
 ];
