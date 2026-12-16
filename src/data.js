@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-15T00:22:20.687Z
+// Fichier généré automatiquement le 2026-12-16T01:55:38.636Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "12:22:20 AM 12/15/2026";
+export const lastUpdate = "1:55:38 AM 12/16/2026";
 
 export const sources = [
     {
@@ -171,6 +171,150 @@ export const themes = [
 ];
 
 export const allVideos = [
+    {
+        "id": "offS93rtUR0",
+        "videoId": "offS93rtUR0",
+        "title": "OpenAI TUE la souris et Tetris piège des IA, ouf + IA et recherche médicale",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=offS93rtUR0",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : OpenAI TUE la souris et Tetris piège des IA, ouf + IA et recherche médicale...",
+        "isShort": false
+    },
+    {
+        "id": "uwlJ_aBY7k8",
+        "videoId": "uwlJ_aBY7k8",
+        "title": "Nvidia traque ses propres puces",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-16",
+        "url": "https://www.youtube.com/watch?v=uwlJ_aBY7k8",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Nvidia traque ses propres puces...",
+        "isShort": false
+    },
+    {
+        "id": "yRsOQrwPtAk",
+        "videoId": "yRsOQrwPtAk",
+        "title": "J'ai testé RTK 7 mois sur Claude Code (-25 % de tokens)",
+        "author": "Etienne Tillier",
+        "source": "@EtienneTillierStudio",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=yRsOQrwPtAk",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Etienne Tillier : J'ai testé RTK 7 mois sur Claude Code (-25 % de tokens)...",
+        "isShort": false
+    },
+    {
+        "id": "xUt1uDMahSQ",
+        "videoId": "xUt1uDMahSQ",
+        "title": "Microsoft Autopilot va tout changer !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=xUt1uDMahSQ",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Microsoft Autopilot va tout changer !...",
+        "isShort": false
+    },
+    {
+        "id": "UbsKvkQaKJo",
+        "videoId": "UbsKvkQaKJo",
+        "title": "Créer son propre Jarvis : LLM local, Claude Code et Fish Audio",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=UbsKvkQaKJo",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : Créer son propre Jarvis : LLM local, Claude Code et Fish Audio...",
+        "isShort": false
+    },
+    {
+        "id": "UsUPlJS_B8s",
+        "videoId": "UsUPlJS_B8s",
+        "title": "Pourquoi 40 entreprises paient un AIOS au lieu de ChatGPT",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=UsUPlJS_B8s",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Pourquoi 40 entreprises paient un AIOS au lieu de ChatGPT...",
+        "isShort": false
+    },
+    {
+        "id": "08cvGJLgfFM",
+        "videoId": "08cvGJLgfFM",
+        "title": "Thomas Berton Live Stream",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=08cvGJLgfFM",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Thomas Berton Live Stream...",
+        "isShort": false
+    },
+    {
+        "id": "TSC-d0tVX5Q",
+        "videoId": "TSC-d0tVX5Q",
+        "title": "Homer, Rick et le droit d'auteur #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=TSC-d0tVX5Q",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Homer, Rick et le droit d'auteur #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "R9ZPRj1X8kg",
+        "videoId": "R9ZPRj1X8kg",
+        "title": "Ton vieux téléphone devient un tableau de bord #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=R9ZPRj1X8kg",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ton vieux téléphone devient un tableau de bord #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "hfOihGAUnQs",
+        "videoId": "hfOihGAUnQs",
+        "title": "Strata : Claude Code sur tes dossiers clients, en local #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=hfOihGAUnQs",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Strata : Claude Code sur tes dossiers clients, en local #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "Ns1kPS03gOU",
+        "videoId": "Ns1kPS03gOU",
+        "title": "Ton logo et ton kit de marque gratuits avec Claude #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=Ns1kPS03gOU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Ton logo et ton kit de marque gratuits avec Claude #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "THW3Fd0HKl4",
+        "videoId": "THW3Fd0HKl4",
+        "title": "IA : Musk avait prévenu Obama",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-15",
+        "url": "https://www.youtube.com/watch?v=THW3Fd0HKl4",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : IA : Musk avait prévenu Obama...",
+        "isShort": false
+    },
     {
         "id": "jMF2_flGzNc",
         "videoId": "jMF2_flGzNc",
@@ -402,13 +546,13 @@ export const allVideos = [
     {
         "id": "r89FVaFRlM0",
         "videoId": "r89FVaFRlM0",
-        "title": "Les 7 IA que je vais garder en 2027 !",
+        "title": "J'ai annulé 35 abonnements IA. Voici les 7 que je garde en 2027 !",
         "author": "Elliott Pierret",
         "source": "@elliottpierret",
         "date": "2026-12-13",
         "url": "https://www.youtube.com/watch?v=r89FVaFRlM0",
         "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Les 7 IA que je vais garder en 2027 !...",
+        "summary": "Nouveauté de Elliott Pierret : J'ai annulé 35 abonnements IA. Voici les 7 que je garde en 2027 !...",
         "isShort": false
     },
     {
@@ -517,7 +661,8 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=j6DYvSg5qUA",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Henri · ExplorIA : Tu n’as plus besoin de payer une centaine d’euros des clé API !...",
-        "isShort": false
+        "duration": 36,
+        "isShort": true
     },
     {
         "id": "ubEt43SOYzw",
@@ -589,6 +734,7 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=6l0oTR5SQQU",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : On épluche Nano Banana 3 !...",
+        "duration": 2202,
         "isShort": false
     },
     {
@@ -856,18 +1002,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "Y-e_anV-gm4",
-        "videoId": "Y-e_anV-gm4",
-        "title": "Nano Banana 3 arrive en calques",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=Y-e_anV-gm4",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Nano Banana 3 arrive en calques...",
-        "isShort": false
-    },
-    {
         "id": "iuW6qNhTmyU",
         "videoId": "iuW6qNhTmyU",
         "title": "CLAUDE APPS : crée ton studio IA de A à Z",
@@ -952,18 +1086,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "7Uv_ki_UVNU",
-        "videoId": "7Uv_ki_UVNU",
-        "title": "Améliorer la vidéo avec des retours #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=7Uv_ki_UVNU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Améliorer la vidéo avec des retours #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "5ckJUlLK5og",
         "videoId": "5ckJUlLK5og",
         "title": "Le piège des ROBOTS IA qu'on va TOUS vouloir CHEZ NOUS",
@@ -997,30 +1119,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ydPd7eyA-9Y",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Le skill gratuit qui gère ta chaîne YouTube avec Claude #claude #youtube...",
-        "isShort": false
-    },
-    {
-        "id": "hQFjMkWhKPw",
-        "videoId": "hQFjMkWhKPw",
-        "title": "Muse, l’IA qui agit à votre place",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=hQFjMkWhKPw",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Muse, l’IA qui agit à votre place...",
-        "isShort": false
-    },
-    {
-        "id": "RkcBxGQNXGg",
-        "videoId": "RkcBxGQNXGg",
-        "title": "Muse est en France, Nano banana bluffe, Jensen avoue : dingueries IA",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=RkcBxGQNXGg",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Muse est en France, Nano banana bluffe, Jensen avoue : dingueries IA...",
         "isShort": false
     },
     {
@@ -1081,42 +1179,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ul6GYUSNgIM",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Louis Graffeuil : Créer de la 3D SANS logiciel avec Claude (tuto complet, 3 exemples)...",
-        "isShort": false
-    },
-    {
-        "id": "yxEpGHR2hVs",
-        "videoId": "yxEpGHR2hVs",
-        "title": "Six IA chinoises gratuites, dont une bloquée en France #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=yxEpGHR2hVs",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Six IA chinoises gratuites, dont une bloquée en France #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "cicSHrDtmQ4",
-        "videoId": "cicSHrDtmQ4",
-        "title": "Kev, l'IA gratuite qui décide en une demi-seconde #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=cicSHrDtmQ4",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Kev, l'IA gratuite qui décide en une demi-seconde #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "UUuB12US1Is",
-        "videoId": "UUuB12US1Is",
-        "title": "Claude signe tout ce qu’il écrit",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=UUuB12US1Is",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Claude signe tout ce qu’il écrit...",
         "isShort": false
     },
     {
@@ -1492,30 +1554,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "2V-pObH9FoU",
-        "videoId": "2V-pObH9FoU",
-        "title": "Une IA privée sur ton téléphone, gratuite et sans internet #ia #android",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=2V-pObH9FoU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Une IA privée sur ton téléphone, gratuite et sans internet #ia #android...",
-        "isShort": false
-    },
-    {
-        "id": "odg_V2YjDsE",
-        "videoId": "odg_V2YjDsE",
-        "title": "Les 10 nouveautés Claude de novembre #claude #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=odg_V2YjDsE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Les 10 nouveautés Claude de novembre #claude #ia...",
-        "isShort": false
-    },
-    {
         "id": "BvyeRMQmOLM",
         "videoId": "BvyeRMQmOLM",
         "title": "Comment créer un Jeu COMPLET avec l'IA en 2027 (c'est choquant)",
@@ -1609,7 +1647,8 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=zAZrV7edGRU",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : Inkling mini 3 : le modèle qui boucle #actu...",
-        "isShort": false
+        "duration": 78,
+        "isShort": true
     },
     {
         "id": "3skKtN9_KRw",
@@ -1813,18 +1852,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=3R0QaSfyh0g",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : 3 Nouveautés incroyables dans Copilot !...",
-        "isShort": false
-    },
-    {
-        "id": "NIX47qhjZUg",
-        "videoId": "NIX47qhjZUg",
-        "title": "L’IA apprend en dormant ?",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-19",
-        "url": "https://www.youtube.com/watch?v=NIX47qhjZUg",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : L’IA apprend en dormant ?...",
         "isShort": false
     },
     {
@@ -2176,18 +2203,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "r8kWla-p6RY",
-        "videoId": "r8kWla-p6RY",
-        "title": "Créer ton 1er Agent IA dans Microsoft Copilot !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-10-30",
-        "url": "https://www.youtube.com/watch?v=r8kWla-p6RY",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Créer ton 1er Agent IA dans Microsoft Copilot !...",
-        "isShort": false
-    },
-    {
         "id": "ybD-stQoHNw",
         "videoId": "ybD-stQoHNw",
         "title": "Kling 4.0 écrase toutes les autres IA vidéo ?",
@@ -2305,18 +2320,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=lvadUitdsA4",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Yassine Sdiri : Personne ne se rend compte de ce que les dirigeants IA préparent...",
-        "isShort": false
-    },
-    {
-        "id": "SFdVEInQh5w",
-        "videoId": "SFdVEInQh5w",
-        "title": "Pub, film, teaser, cours : tout ce que Claude peut monter pour vous (sans studio)",
-        "author": "Ludovic Nédélec",
-        "source": "@LudovicNedelec",
-        "date": "2026-10-16",
-        "url": "https://www.youtube.com/watch?v=SFdVEInQh5w",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Pub, film, teaser, cours : tout ce que Claude peut monter pour vous (sans studio)...",
         "isShort": false
     }
 ];
