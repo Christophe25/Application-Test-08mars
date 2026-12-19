@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-18T11:59:14.955Z
+// Fichier généré automatiquement le 2026-12-19T11:29:17.016Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "11:59:14 AM 12/18/2026";
+export const lastUpdate = "11:29:17 AM 12/19/2026";
 
 export const sources = [
     {
@@ -172,16 +172,112 @@ export const themes = [
 
 export const allVideos = [
     {
-        "id": "Ou6wRn7jrmQ",
-        "videoId": "Ou6wRn7jrmQ",
-        "title": "J'ai donné ce rush à Claude, voilà ce qu'il m'a rendu",
+        "id": "RzOS-MIE1lw",
+        "videoId": "RzOS-MIE1lw",
+        "title": "Génère un site web magnifique avec l'IA !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=RzOS-MIE1lw",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Génère un site web magnifique avec l'IA !...",
+        "isShort": false
+    },
+    {
+        "id": "XsFbjMxgiXo",
+        "videoId": "XsFbjMxgiXo",
+        "title": "40 entreprises me paient un employé IA #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=XsFbjMxgiXo",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : 40 entreprises me paient un employé IA #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "v6wBNntiPCw",
+        "videoId": "v6wBNntiPCw",
+        "title": "Le skill gratuit qui audite ton Claude #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=v6wBNntiPCw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Le skill gratuit qui audite ton Claude #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "angPDUk5C_s",
+        "videoId": "angPDUk5C_s",
+        "title": "Voici 7 livres de marketing transformés en skills pour Claude !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=angPDUk5C_s",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Voici 7 livres de marketing transformés en skills pour Claude !...",
+        "isShort": false
+    },
+    {
+        "id": "zVMnPWPF5PA",
+        "videoId": "zVMnPWPF5PA",
+        "title": "5 IA que plus personne n'utilise !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=zVMnPWPF5PA",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : 5 IA que plus personne n'utilise !...",
+        "isShort": false
+    },
+    {
+        "id": "X2w-u2YMHdw",
+        "videoId": "X2w-u2YMHdw",
+        "title": "Je crée l’assistant IA dont j’ai toujours rêvé (vlog)",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=X2w-u2YMHdw",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Je crée l’assistant IA dont j’ai toujours rêvé (vlog)...",
+        "isShort": false
+    },
+    {
+        "id": "QqDYSlD0DWM",
+        "videoId": "QqDYSlD0DWM",
+        "title": "DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=QqDYSlD0DWM",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)...",
+        "isShort": false
+    },
+    {
+        "id": "A-jIj_9lBSc",
+        "videoId": "A-jIj_9lBSc",
+        "title": "Skydive d'OpenAI GRATUIT sur Windows (OPEN SOURCE)",
         "author": "iAlan",
         "source": "@iAlan_automatise",
         "date": "2026-12-18",
-        "url": "https://www.youtube.com/watch?v=Ou6wRn7jrmQ",
+        "url": "https://www.youtube.com/watch?v=A-jIj_9lBSc",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : J'ai donné ce rush à Claude, voilà ce qu'il m'a rendu...",
+        "summary": "Nouveauté de iAlan : Skydive d'OpenAI GRATUIT sur Windows (OPEN SOURCE)...",
         "isShort": false
+    },
+    {
+        "id": "4RjLbYbBZ6A",
+        "videoId": "4RjLbYbBZ6A",
+        "title": "Tes traductions Claude sont marquées #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=4RjLbYbBZ6A",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Tes traductions Claude sont marquées #Shorts...",
+        "isShort": true
     },
     {
         "id": "5emW8ec6nyc",
@@ -194,6 +290,66 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Scroller pendant que Claude code #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "jh6mj7BqcPQ",
+        "videoId": "jh6mj7BqcPQ",
+        "title": "Claude répond à tes clients sur WhatsApp #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=jh6mj7BqcPQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Claude répond à tes clients sur WhatsApp #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "iyCn-vnBN-8",
+        "videoId": "iyCn-vnBN-8",
+        "title": "Une IA énorme sur ton PC normal, gratuitement #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=iyCn-vnBN-8",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Une IA énorme sur ton PC normal, gratuitement #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "Ka7Zdn22Lfk",
+        "videoId": "Ka7Zdn22Lfk",
+        "title": "19 trucs COMPLÈTEMENT FOUS que les gens font avec GPT-6.3 Astra",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=Ka7Zdn22Lfk",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : 19 trucs COMPLÈTEMENT FOUS que les gens font avec GPT-6.3 Astra...",
+        "isShort": false
+    },
+    {
+        "id": "UsojyZywZrU",
+        "videoId": "UsojyZywZrU",
+        "title": "Les GPU gratuits de Google dans Claude Code #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=UsojyZywZrU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Les GPU gratuits de Google dans Claude Code #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "_Q7FWlzGvDY",
+        "videoId": "_Q7FWlzGvDY",
+        "title": "Mistral 5 défie la Chine, les IA US dans la panade !",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-18",
+        "url": "https://www.youtube.com/watch?v=_Q7FWlzGvDY",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Mistral 5 défie la Chine, les IA US dans la panade !...",
+        "isShort": false
     },
     {
         "id": "X7pLgk1Guzw",
@@ -229,18 +385,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=3Yx3LbDolBA",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : Trie tous les documents de ton PC en 1 min !...",
-        "isShort": false
-    },
-    {
-        "id": "gS03wBtFqPs",
-        "videoId": "gS03wBtFqPs",
-        "title": "DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-12-17",
-        "url": "https://www.youtube.com/watch?v=gS03wBtFqPs",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)...",
         "isShort": false
     },
     {
@@ -294,13 +438,13 @@ export const allVideos = [
     {
         "id": "ccLUP5g__S0",
         "videoId": "ccLUP5g__S0",
-        "title": "Pourquoi tes vidéos montées avec Claude se ressemblent toutes",
+        "title": "Arrête de monter tes vidéos avec Claude Code sans méthode concrète",
         "author": "Baptiste Simard - IA",
         "source": "@BaptIA",
         "date": "2026-12-17",
         "url": "https://www.youtube.com/watch?v=ccLUP5g__S0",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Pourquoi tes vidéos montées avec Claude se ressemblent toutes...",
+        "summary": "Nouveauté de Baptiste Simard - IA : Arrête de monter tes vidéos avec Claude Code sans méthode concrète...",
         "isShort": false
     },
     {
@@ -928,18 +1072,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "f9ZyoyQ2CaI",
-        "videoId": "f9ZyoyQ2CaI",
-        "title": "Claude Duet arrive, sauf en France",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=f9ZyoyQ2CaI",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Claude Duet arrive, sauf en France...",
-        "isShort": false
-    },
-    {
         "id": "kmcJc9GLEJI",
         "videoId": "kmcJc9GLEJI",
         "title": "Avant de reposer une seule question à Claude, fais ces 5 réglages !",
@@ -987,30 +1119,6 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Rush brut vs monté par Claude Opus 5.5...",
         "isShort": false
-    },
-    {
-        "id": "tJiwfsfaJ_8",
-        "videoId": "tJiwfsfaJ_8",
-        "title": "Brancher Claude à ta chaîne YouTube #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=tJiwfsfaJ_8",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Brancher Claude à ta chaîne YouTube #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "HIZhyBFZBOw",
-        "videoId": "HIZhyBFZBOw",
-        "title": "1,17 million de tokens juste pour lister ses outils #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=HIZhyBFZBOw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : 1,17 million de tokens juste pour lister ses outils #Shorts...",
-        "isShort": true
     },
     {
         "id": "58_Z0tqMft8",
@@ -1265,18 +1373,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "ydPd7eyA-9Y",
-        "videoId": "ydPd7eyA-9Y",
-        "title": "Le skill gratuit qui gère ta chaîne YouTube avec Claude #claude #youtube",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=ydPd7eyA-9Y",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Le skill gratuit qui gère ta chaîne YouTube avec Claude #claude #youtube...",
-        "isShort": false
-    },
-    {
         "id": "bu83MK0PP6M",
         "videoId": "bu83MK0PP6M",
         "title": "Le plugin Claude Code le plus dangereux du moment !",
@@ -1334,30 +1430,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ul6GYUSNgIM",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Louis Graffeuil : Créer de la 3D SANS logiciel avec Claude (tuto complet, 3 exemples)...",
-        "isShort": false
-    },
-    {
-        "id": "DXh58IwA_JI",
-        "videoId": "DXh58IwA_JI",
-        "title": "Mon écosystème IA avec Claude Code : 4 000 leads en 6 semaines #claudecode #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=DXh58IwA_JI",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Mon écosystème IA avec Claude Code : 4 000 leads en 6 semaines #claudecode #ia...",
-        "isShort": false
-    },
-    {
-        "id": "sQmzLbHh_Vo",
-        "videoId": "sQmzLbHh_Vo",
-        "title": "Claude vient de tuer des dizaines de startups !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-07",
-        "url": "https://www.youtube.com/watch?v=sQmzLbHh_Vo",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude vient de tuer des dizaines de startups !...",
         "isShort": false
     },
     {
@@ -1454,18 +1526,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=Eu_OiX9tDOk",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Aurélien Fagioli : Je t'offre mon appli pour générer tes vidéos IA (Higgsfield) !...",
-        "isShort": false
-    },
-    {
-        "id": "s14ugT5IFaQ",
-        "videoId": "s14ugT5IFaQ",
-        "title": "Le Spotify Wrapped de Claude, gratuit et en français #claude #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-06",
-        "url": "https://www.youtube.com/watch?v=s14ugT5IFaQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Le Spotify Wrapped de Claude, gratuit et en français #claude #ia...",
         "isShort": false
     },
     {
@@ -1709,19 +1769,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "zAZrV7edGRU",
-        "videoId": "zAZrV7edGRU",
-        "title": "Inkling mini 3 : le modèle qui boucle #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=zAZrV7edGRU",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Inkling mini 3 : le modèle qui boucle #actu...",
-        "duration": 78,
-        "isShort": true
-    },
-    {
         "id": "3skKtN9_KRw",
         "videoId": "3skKtN9_KRw",
         "title": "Google DeepMind vient de réaliser l’impensable (AlphaGenome 2)",
@@ -1839,18 +1886,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=5yXFN39CrYc",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : Comment créer TOUS vos documents avec Claude IA ? (Tuto Claude Artéfacts)...",
-        "isShort": false
-    },
-    {
-        "id": "BJ0pX_RqneY",
-        "videoId": "BJ0pX_RqneY",
-        "title": "Olares One : ce MONSTRE fait tourner mes agents IA en local",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-24",
-        "url": "https://www.youtube.com/watch?v=BJ0pX_RqneY",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Olares One : ce MONSTRE fait tourner mes agents IA en local...",
         "isShort": false
     },
     {
@@ -2106,30 +2141,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "2HOLG0YxDDs",
-        "videoId": "2HOLG0YxDDs",
-        "title": "5 compétences à connaitre dans l'IA !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-11-11",
-        "url": "https://www.youtube.com/watch?v=2HOLG0YxDDs",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : 5 compétences à connaitre dans l'IA !...",
-        "isShort": false
-    },
-    {
-        "id": "BkJcDka6x48",
-        "videoId": "BkJcDka6x48",
-        "title": "15 pièges à éviter pour maîtriser Claude !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-11-09",
-        "url": "https://www.youtube.com/watch?v=BkJcDka6x48",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : 15 pièges à éviter pour maîtriser Claude !...",
-        "isShort": false
-    },
-    {
         "id": "R4oAY_eFlKg",
         "videoId": "R4oAY_eFlKg",
         "title": "Les 5 nouvelles règles du contenu à l'ère de l'IA",
@@ -2307,18 +2318,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=7j1am3c75Y0",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Simon Music : Anthropic vient d’annoncer la FIN du salariat....",
-        "isShort": false
-    },
-    {
-        "id": "CQqwNfvvqWc",
-        "videoId": "CQqwNfvvqWc",
-        "title": "Claude code devient facile quand tu comprend ça",
-        "author": "Ludovic Nédélec",
-        "source": "@LudovicNedelec",
-        "date": "2026-10-19",
-        "url": "https://www.youtube.com/watch?v=CQqwNfvvqWc",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Claude code devient facile quand tu comprend ça...",
         "isShort": false
     }
 ];
