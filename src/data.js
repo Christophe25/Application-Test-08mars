@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-19T11:29:17.016Z
+// Fichier généré automatiquement le 2026-12-20T11:36:11.056Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "11:29:17 AM 12/19/2026";
+export const lastUpdate = "11:36:11 AM 12/20/2026";
 
 export const sources = [
     {
@@ -172,6 +172,78 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "t4VlnPlBzao",
+        "videoId": "t4VlnPlBzao",
+        "title": "PDF Spaces va gérer tes contrats !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=t4VlnPlBzao",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : PDF Spaces va gérer tes contrats !...",
+        "isShort": false
+    },
+    {
+        "id": "ocX-_XLD3UI",
+        "videoId": "ocX-_XLD3UI",
+        "title": "Attends… Claude a monté ce podcast ?",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=ocX-_XLD3UI",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Attends… Claude a monté ce podcast ?...",
+        "isShort": false
+    },
+    {
+        "id": "xeXSaXsgSiI",
+        "videoId": "xeXSaXsgSiI",
+        "title": "Wi-Fi lent : c'est la faute du voisin #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=xeXSaXsgSiI",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Wi-Fi lent : c'est la faute du voisin #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "nwsSpS9Zh1w",
+        "videoId": "nwsSpS9Zh1w",
+        "title": "ChatGPT a déjà tout oublié #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=nwsSpS9Zh1w",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : ChatGPT a déjà tout oublié #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "dSbqDfApyJM",
+        "videoId": "dSbqDfApyJM",
+        "title": "10/10 des meilleurs skills Claude mais ils deviennent de plus en plus illégaux !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=dSbqDfApyJM",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : 10/10 des meilleurs skills Claude mais ils deviennent de plus en plus illégaux !...",
+        "isShort": false
+    },
+    {
+        "id": "g2lkrp3Vtg4",
+        "videoId": "g2lkrp3Vtg4",
+        "title": "Tu peux maintenant contrôler ton Mac à la voix, avec une app gratuite.",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=g2lkrp3Vtg4",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Tu peux maintenant contrôler ton Mac à la voix, avec une app gratuite....",
+        "isShort": false
+    },
+    {
         "id": "RzOS-MIE1lw",
         "videoId": "RzOS-MIE1lw",
         "title": "Génère un site web magnifique avec l'IA !",
@@ -182,6 +254,54 @@ export const allVideos = [
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : Génère un site web magnifique avec l'IA !...",
         "isShort": false
+    },
+    {
+        "id": "HyulLdAOYtw",
+        "videoId": "HyulLdAOYtw",
+        "title": "113 000 paramètres pour simuler le monde physique",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=HyulLdAOYtw",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : 113 000 paramètres pour simuler le monde physique...",
+        "isShort": false
+    },
+    {
+        "id": "uA5d6AlNZHQ",
+        "videoId": "uA5d6AlNZHQ",
+        "title": "Un iPhone DANS ton terminal, piloté par ton IA",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=uA5d6AlNZHQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Un iPhone DANS ton terminal, piloté par ton IA...",
+        "isShort": false
+    },
+    {
+        "id": "LZsP6JCsacY",
+        "videoId": "LZsP6JCsacY",
+        "title": "Ta pub vidéo IA avec l'outil gratuit de TikTok #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=LZsP6JCsacY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ta pub vidéo IA avec l'outil gratuit de TikTok #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "OECmSuya7s4",
+        "videoId": "OECmSuya7s4",
+        "title": "Un miroir embué codé avec Claude #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=OECmSuya7s4",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Un miroir embué codé avec Claude #Shorts...",
+        "isShort": true
     },
     {
         "id": "XsFbjMxgiXo",
@@ -205,6 +325,30 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=v6wBNntiPCw",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Le skill gratuit qui audite ton Claude #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "ElYyfELv1l8",
+        "videoId": "ElYyfELv1l8",
+        "title": "Comment créer une pub avec Claude et Muse Video 2",
+        "author": "Ludovic Nédélec",
+        "source": "@LudovicNedelec",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=ElYyfELv1l8",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Ludovic Nédélec : Comment créer une pub avec Claude et Muse Video 2...",
+        "isShort": false
+    },
+    {
+        "id": "ctPDqswpv94",
+        "videoId": "ctPDqswpv94",
+        "title": "Mistral 5 : le pari anti-Chine",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-19",
+        "url": "https://www.youtube.com/watch?v=ctPDqswpv94",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Mistral 5 : le pari anti-Chine...",
         "isShort": false
     },
     {
@@ -856,30 +1000,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "wn1k4VftWWE",
-        "videoId": "wn1k4VftWWE",
-        "title": "T'as construit quoi avec Claude ? #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=wn1k4VftWWE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : T'as construit quoi avec Claude ? #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "_kTsUOoBD7w",
-        "videoId": "_kTsUOoBD7w",
-        "title": "Sellbird explose sur GitHub, et ce qu'il coûte #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=_kTsUOoBD7w",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Sellbird explose sur GitHub, et ce qu'il coûte #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "QjHUYEHzZ2E",
         "videoId": "QjHUYEHzZ2E",
         "title": "10 outils gratuits pour monter tes vidéos avec Claude Code #claude #ia",
@@ -937,18 +1057,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=NyiyLarEAFA",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : GPT-6.3 Astra, l'IA dingue qui bosse seule 24h ! + Le plan pour un projet IA...",
-        "isShort": false
-    },
-    {
-        "id": "jv72xt3Pxxg",
-        "videoId": "jv72xt3Pxxg",
-        "title": "Anthropic: l’IA qui se protège",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=jv72xt3Pxxg",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : Anthropic: l’IA qui se protège...",
         "isShort": false
     },
     {
@@ -1046,30 +1154,6 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Ce podcast a été monté par Claude (avant / après)...",
         "isShort": false
-    },
-    {
-        "id": "wtwIicRDBho",
-        "videoId": "wtwIicRDBho",
-        "title": "Quelqu'un se sert de ton Wi-Fi ? #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=wtwIicRDBho",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Quelqu'un se sert de ton Wi-Fi ? #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "NtSO3lLe1Ak",
-        "videoId": "NtSO3lLe1Ak",
-        "title": "Je monte mes reels avec Claude Code #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=NtSO3lLe1Ak",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Je monte mes reels avec Claude Code #Shorts...",
-        "isShort": true
     },
     {
         "id": "kmcJc9GLEJI",
@@ -1337,18 +1421,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "ZPhRvdSnB5Q",
-        "videoId": "ZPhRvdSnB5Q",
-        "title": "Mario Party DS en ligne à 4 : l'émulateur gratuit et open source",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=ZPhRvdSnB5Q",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Mario Party DS en ligne à 4 : l'émulateur gratuit et open source...",
-        "isShort": false
-    },
-    {
         "id": "5ckJUlLK5og",
         "videoId": "5ckJUlLK5og",
         "title": "Le piège des ROBOTS IA qu'on va TOUS vouloir CHEZ NOUS",
@@ -1370,30 +1442,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=1SIYiZ2M6nU",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Baptiste Simard - IA : Les 5 règles de SpaceX pour que ton IA arrête de bâcler #ia #claude...",
-        "isShort": false
-    },
-    {
-        "id": "bu83MK0PP6M",
-        "videoId": "bu83MK0PP6M",
-        "title": "Le plugin Claude Code le plus dangereux du moment !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=bu83MK0PP6M",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Le plugin Claude Code le plus dangereux du moment !...",
-        "isShort": false
-    },
-    {
-        "id": "agCIABRdfdU",
-        "videoId": "agCIABRdfdU",
-        "title": "Tu peux maintenant utiliser Claude Code sans payer un seul token !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=agCIABRdfdU",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Tu peux maintenant utiliser Claude Code sans payer un seul token !...",
         "isShort": false
     },
     {
@@ -1454,18 +1502,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=AyOcRhnUXN8",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : Deux nouveaux modèles IA du groupe d’Alibaba #actu...",
-        "isShort": false
-    },
-    {
-        "id": "AGWo1LUuzKQ",
-        "videoId": "AGWo1LUuzKQ",
-        "title": "Smash Bros. Melee avec plus de 30 personnages en plus (mod gratuit)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-07",
-        "url": "https://www.youtube.com/watch?v=AGWo1LUuzKQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Smash Bros. Melee avec plus de 30 personnages en plus (mod gratuit)...",
         "isShort": false
     },
     {
@@ -1865,18 +1901,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "0BFWWFNEhl4",
-        "videoId": "0BFWWFNEhl4",
-        "title": "Claude vient de résoudre un mystère des trous noirs",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-25",
-        "url": "https://www.youtube.com/watch?v=0BFWWFNEhl4",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Claude vient de résoudre un mystère des trous noirs...",
-        "isShort": false
-    },
-    {
         "id": "5yXFN39CrYc",
         "videoId": "5yXFN39CrYc",
         "title": "Comment créer TOUS vos documents avec Claude IA ? (Tuto Claude Artéfacts)",
@@ -2102,18 +2126,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=4TbWuUdTIB0",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : J'ai laissé ChatGPT contrôler mon ordi ! #ChatGPT #IntelligenceArtificielle #AgentsIA...",
-        "isShort": false
-    },
-    {
-        "id": "DG8wUtLntDs",
-        "videoId": "DG8wUtLntDs",
-        "title": "Claude : Créer ta première équipe d'Agents IA en 30 min ! (sans coder)",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=DG8wUtLntDs",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Claude : Créer ta première équipe d'Agents IA en 30 min ! (sans coder)...",
         "isShort": false
     },
     {
