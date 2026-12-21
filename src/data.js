@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-20T11:36:11.056Z
+// Fichier généré automatiquement le 2026-12-21T14:07:32.949Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "11:36:11 AM 12/20/2026";
+export const lastUpdate = "2:07:32 PM 12/21/2026";
 
 export const sources = [
     {
@@ -172,6 +172,102 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "SykucFOLHJ8",
+        "videoId": "SykucFOLHJ8",
+        "title": "Tu peux maintenant demander à ChatGPT de retirer ton numéro de téléphone d'internet",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=SykucFOLHJ8",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Tu peux maintenant demander à ChatGPT de retirer ton numéro de téléphone d'internet...",
+        "isShort": false
+    },
+    {
+        "id": "yozZ7rwzI8A",
+        "videoId": "yozZ7rwzI8A",
+        "title": "Copilot dans Excel, 5 tâches à lui déléguer !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=yozZ7rwzI8A",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Copilot dans Excel, 5 tâches à lui déléguer !...",
+        "isShort": false
+    },
+    {
+        "id": "jNakslF4iZ4",
+        "videoId": "jNakslF4iZ4",
+        "title": "Le même rush, avant et après Claude",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=jNakslF4iZ4",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Le même rush, avant et après Claude...",
+        "isShort": false
+    },
+    {
+        "id": "fLAYAa4b4wI",
+        "videoId": "fLAYAa4b4wI",
+        "title": "Claude devient photographe toute la nuit #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=fLAYAa4b4wI",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Claude devient photographe toute la nuit #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "-oQVI9OfnJs",
+        "videoId": "-oQVI9OfnJs",
+        "title": "53 heures gagnées en un mois avec l'IA #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=-oQVI9OfnJs",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : 53 heures gagnées en un mois avec l'IA #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "5n2wb6I4Umc",
+        "videoId": "5n2wb6I4Umc",
+        "title": "Lyria 4 : l'IA édite vos chansons",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-21",
+        "url": "https://www.youtube.com/watch?v=5n2wb6I4Umc",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : Lyria 4 : l'IA édite vos chansons...",
+        "isShort": false
+    },
+    {
+        "id": "Tl-nFlUqQi0",
+        "videoId": "Tl-nFlUqQi0",
+        "title": "8 certifications à ajouter sur ton CV !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=Tl-nFlUqQi0",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : 8 certifications à ajouter sur ton CV !...",
+        "isShort": false
+    },
+    {
+        "id": "gGeWqf4vX0I",
+        "videoId": "gGeWqf4vX0I",
+        "title": "Meta transforme une phrase en scène de film avec Muse Video 2",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=gGeWqf4vX0I",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Meta transforme une phrase en scène de film avec Muse Video 2...",
+        "isShort": false
+    },
+    {
         "id": "t4VlnPlBzao",
         "videoId": "t4VlnPlBzao",
         "title": "PDF Spaces va gérer tes contrats !",
@@ -181,6 +277,30 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=t4VlnPlBzao",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : PDF Spaces va gérer tes contrats !...",
+        "isShort": false
+    },
+    {
+        "id": "_K1HUwqBraA",
+        "videoId": "_K1HUwqBraA",
+        "title": "Créer un Site avec l’IA comme le top 1% (Guide Complet Débutant)",
+        "author": "Yassine Sdiri",
+        "source": "@yassine-sdiri",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=_K1HUwqBraA",
+        "category": "Business & Monétisation IA",
+        "summary": "Nouveauté de Yassine Sdiri : Créer un Site avec l’IA comme le top 1% (Guide Complet Débutant)...",
+        "isShort": false
+    },
+    {
+        "id": "Dn7c4gW4xD4",
+        "videoId": "Dn7c4gW4xD4",
+        "title": "Claude + Seedance 2.6 = un Studio 3D (GRATUIT)",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=Dn7c4gW4xD4",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Claude + Seedance 2.6 = un Studio 3D (GRATUIT)...",
         "isShort": false
     },
     {
@@ -194,6 +314,18 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Attends… Claude a monté ce podcast ?...",
         "isShort": false
+    },
+    {
+        "id": "HxofUPQwMZc",
+        "videoId": "HxofUPQwMZc",
+        "title": "Sellbird peut griller ton adresse mail : 3 règles #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-20",
+        "url": "https://www.youtube.com/watch?v=HxofUPQwMZc",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Sellbird peut griller ton adresse mail : 3 règles #Shorts...",
+        "isShort": true
     },
     {
         "id": "xeXSaXsgSiI",
@@ -832,42 +964,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "08cvGJLgfFM",
-        "videoId": "08cvGJLgfFM",
-        "title": "Thomas Berton Live Stream",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-15",
-        "url": "https://www.youtube.com/watch?v=08cvGJLgfFM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Thomas Berton Live Stream...",
-        "isShort": false
-    },
-    {
-        "id": "TSC-d0tVX5Q",
-        "videoId": "TSC-d0tVX5Q",
-        "title": "Homer, Rick et le droit d'auteur #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-15",
-        "url": "https://www.youtube.com/watch?v=TSC-d0tVX5Q",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Homer, Rick et le droit d'auteur #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "R9ZPRj1X8kg",
-        "videoId": "R9ZPRj1X8kg",
-        "title": "Ton vieux téléphone devient un tableau de bord #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-15",
-        "url": "https://www.youtube.com/watch?v=R9ZPRj1X8kg",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Ton vieux téléphone devient un tableau de bord #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "hfOihGAUnQs",
         "videoId": "hfOihGAUnQs",
         "title": "Strata : Claude Code sur tes dossiers clients, en local #claude #ia",
@@ -1045,18 +1141,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=jzzH7I8S37w",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : GPT-6.3 Astra, l'IA dingue qui bosse seule 24h !...",
-        "isShort": false
-    },
-    {
-        "id": "NyiyLarEAFA",
-        "videoId": "NyiyLarEAFA",
-        "title": "GPT-6.3 Astra, l'IA dingue qui bosse seule 24h ! + Le plan pour un projet IA",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=NyiyLarEAFA",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : GPT-6.3 Astra, l'IA dingue qui bosse seule 24h ! + Le plan pour un projet IA...",
         "isShort": false
     },
     {
@@ -1289,30 +1373,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "34RpydgJtxs",
-        "videoId": "34RpydgJtxs",
-        "title": "Claude rend ton Wifi 10x plus rapide ?",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=34RpydgJtxs",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude rend ton Wifi 10x plus rapide ?...",
-        "isShort": false
-    },
-    {
-        "id": "imfiR8D6eck",
-        "videoId": "imfiR8D6eck",
-        "title": "Un des chercheurs qui entraînent Claude vient de révéler ses 4 astuces !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=imfiR8D6eck",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Un des chercheurs qui entraînent Claude vient de révéler ses 4 astuces !...",
-        "isShort": false
-    },
-    {
         "id": "1G9SWVxtwj0",
         "videoId": "1G9SWVxtwj0",
         "title": "57 milliards de paramètres avec seulement 8 Go de VRAM ? (+ Test Local)",
@@ -1322,18 +1382,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=1G9SWVxtwj0",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : 57 milliards de paramètres avec seulement 8 Go de VRAM ? (+ Test Local)...",
-        "isShort": false
-    },
-    {
-        "id": "vvkamQwdkew",
-        "videoId": "vvkamQwdkew",
-        "title": "Cet outil te prévient quand un produit revient en stock",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-10",
-        "url": "https://www.youtube.com/watch?v=vvkamQwdkew",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Cet outil te prévient quand un produit revient en stock...",
         "isShort": false
     },
     {
@@ -1358,18 +1406,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=VNP1_dzNSjE",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Nano Banana 3 : vraiment mieux que ChatGPT, ou juste différent ?...",
-        "isShort": false
-    },
-    {
-        "id": "iuW6qNhTmyU",
-        "videoId": "iuW6qNhTmyU",
-        "title": "CLAUDE APPS : crée ton studio IA de A à Z",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-09",
-        "url": "https://www.youtube.com/watch?v=iuW6qNhTmyU",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE APPS : crée ton studio IA de A à Z...",
         "isShort": false
     },
     {
@@ -2093,18 +2129,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "kwTL0FhRhAw",
-        "videoId": "kwTL0FhRhAw",
-        "title": "Créer une équipe d'Agents IA dans Claude !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-11-13",
-        "url": "https://www.youtube.com/watch?v=kwTL0FhRhAw",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Créer une équipe d'Agents IA dans Claude !...",
-        "isShort": false
-    },
-    {
         "id": "t3jS0Af12a8",
         "videoId": "t3jS0Af12a8",
         "title": "La Chute du Patron de Nvidia (Jensen Huang)",
@@ -2318,18 +2342,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=c-ggN7Z5-vw",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Aurélien Fagioli : Hermes Agent : Le Guide le plus Complet pour Débutants (No Code) !...",
-        "isShort": false
-    },
-    {
-        "id": "7j1am3c75Y0",
-        "videoId": "7j1am3c75Y0",
-        "title": "Anthropic vient d’annoncer la FIN du salariat.",
-        "author": "Simon Music",
-        "source": "@Simon_bcome",
-        "date": "2026-10-21",
-        "url": "https://www.youtube.com/watch?v=7j1am3c75Y0",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Simon Music : Anthropic vient d’annoncer la FIN du salariat....",
         "isShort": false
     }
 ];
