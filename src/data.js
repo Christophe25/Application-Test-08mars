@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-23T13:05:08.675Z
+// Fichier généré automatiquement le 2026-12-24T13:12:47.416Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "1:05:08 PM 12/23/2026";
+export const lastUpdate = "1:12:47 PM 12/24/2026";
 
 export const sources = [
     {
@@ -172,6 +172,54 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "4jN4KdmN9yA",
+        "videoId": "4jN4KdmN9yA",
+        "title": "CLAUDE OPUS 5.6 peut presque TOUT faire",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=4jN4KdmN9yA",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE OPUS 5.6 peut presque TOUT faire...",
+        "isShort": false
+    },
+    {
+        "id": "FED7y7Lu6Vk",
+        "videoId": "FED7y7Lu6Vk",
+        "title": "5 skills Claude pour gagner du temps au quotidien !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=FED7y7Lu6Vk",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : 5 skills Claude pour gagner du temps au quotidien !...",
+        "isShort": false
+    },
+    {
+        "id": "5uh7o7WBlDc",
+        "videoId": "5uh7o7WBlDc",
+        "title": "Le créateur de Claude Code conseille d'effacer tes skills #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=5uh7o7WBlDc",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Le créateur de Claude Code conseille d'effacer tes skills #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "cM_To5Ty6Wk",
+        "videoId": "cM_To5Ty6Wk",
+        "title": "Ta télé, ton vieil iPad et ton routeur : Claude les reprogramme #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=cM_To5Ty6Wk",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ta télé, ton vieil iPad et ton routeur : Claude les reprogramme #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "melpl3fHylw",
         "videoId": "melpl3fHylw",
         "title": "Arrête de gaspiller tes tokens Claude pour des PDF !",
@@ -182,6 +230,90 @@ export const allVideos = [
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : Arrête de gaspiller tes tokens Claude pour des PDF !...",
         "isShort": false
+    },
+    {
+        "id": "GXr5ed-cN-4",
+        "videoId": "GXr5ed-cN-4",
+        "title": "Le plan machiavélique des géants de l’IA",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=GXr5ed-cN-4",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Le plan machiavélique des géants de l’IA...",
+        "isShort": false
+    },
+    {
+        "id": "cuTTwkh00Q4",
+        "videoId": "cuTTwkh00Q4",
+        "title": "Une nouvelle ère pour les agents IA !",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=cuTTwkh00Q4",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : Une nouvelle ère pour les agents IA !...",
+        "isShort": false
+    },
+    {
+        "id": "xBa8voXPmhg",
+        "videoId": "xBa8voXPmhg",
+        "title": "La bibliothèque de prompts Seedance à copier-coller",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=xBa8voXPmhg",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : La bibliothèque de prompts Seedance à copier-coller...",
+        "isShort": false
+    },
+    {
+        "id": "E2xggYN_8ss",
+        "videoId": "E2xggYN_8ss",
+        "title": "Sellbird te trouve des clients : les 3 règles en France #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=E2xggYN_8ss",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Sellbird te trouve des clients : les 3 règles en France #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "HNADib8uyZQ",
+        "videoId": "HNADib8uyZQ",
+        "title": "Elon Musk construit le plus grand bâtiment de l'histoire #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=HNADib8uyZQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Elon Musk construit le plus grand bâtiment de l'histoire #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "o27U8Pa378Y",
+        "videoId": "o27U8Pa378Y",
+        "title": "L'IA d'OpenAI qui cache ce qu'elle pense #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=o27U8Pa378Y",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : L'IA d'OpenAI qui cache ce qu'elle pense #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "aHNOba0QJNw",
+        "videoId": "aHNOba0QJNw",
+        "title": "Ton Wi-Fi rame ? Demande plutôt à Claude #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=aHNOba0QJNw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ton Wi-Fi rame ? Demande plutôt à Claude #Shorts...",
+        "isShort": true
     },
     {
         "id": "K3TbBJPYP3k",
@@ -253,6 +385,30 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=2ZaaptvdcKo",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Tu l’avais vu ?.....",
+        "isShort": false
+    },
+    {
+        "id": "o33UlyLXsYU",
+        "videoId": "o33UlyLXsYU",
+        "title": "Comment l'IA a COUPÉ le monde en DEUX",
+        "author": "Ludo Salenne",
+        "source": "@LudovicSalenne",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=o33UlyLXsYU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Ludo Salenne : Comment l'IA a COUPÉ le monde en DEUX...",
+        "isShort": false
+    },
+    {
+        "id": "LCUyyGUd3BU",
+        "videoId": "LCUyyGUd3BU",
+        "title": "4 États défient l’IA en justice",
+        "author": "Renaud Dékode",
+        "source": "@RenaudDekode",
+        "date": "2026-12-23",
+        "url": "https://www.youtube.com/watch?v=LCUyyGUd3BU",
+        "category": "Actualités Tech",
+        "summary": "Nouveauté de Renaud Dékode : 4 États défient l’IA en justice...",
         "isShort": false
     },
     {
@@ -361,78 +517,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=n0ySnS18TgQ",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Les stats d'un club pro pour un match amateur #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "L8izCGtQTCM",
-        "videoId": "L8izCGtQTCM",
-        "title": "Bohemian Rhapsody recréée avec un seul bip #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=L8izCGtQTCM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Bohemian Rhapsody recréée avec un seul bip #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "ga4zPljLZSU",
-        "videoId": "ga4zPljLZSU",
-        "title": "Mes outils IA en 15 secondes #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=ga4zPljLZSU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Mes outils IA en 15 secondes #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "6qcnM9JCjQo",
-        "videoId": "6qcnM9JCjQo",
-        "title": "Une seule IA dans tous tes outils #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=6qcnM9JCjQo",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Une seule IA dans tous tes outils #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "pPT9Wj1G9Dw",
-        "videoId": "pPT9Wj1G9Dw",
-        "title": "ChatGPT lit ce que tu écris en regardant ton stylo #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=pPT9Wj1G9Dw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : ChatGPT lit ce que tu écris en regardant ton stylo #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "q9-IiIYsjuA",
-        "videoId": "q9-IiIYsjuA",
-        "title": "La fin des casinos ? ChatGPT prédit la roulette #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=q9-IiIYsjuA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : La fin des casinos ? ChatGPT prédit la roulette #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "P2VGTSrGngM",
-        "videoId": "P2VGTSrGngM",
-        "title": "ChatGPT a déchiffré les fichiers d'Epstein #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=P2VGTSrGngM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : ChatGPT a déchiffré les fichiers d'Epstein #Shorts...",
         "isShort": true
     },
     {
@@ -1288,18 +1372,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "nHJeANrEWb4",
-        "videoId": "nHJeANrEWb4",
-        "title": "GPT-6.3 Astra bosse 24 h seul",
-        "author": "Renaud Dékode",
-        "source": "@RenaudDekode",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=nHJeANrEWb4",
-        "category": "Actualités Tech",
-        "summary": "Nouveauté de Renaud Dékode : GPT-6.3 Astra bosse 24 h seul...",
-        "isShort": false
-    },
-    {
         "id": "yz5_RE0LA38",
         "videoId": "yz5_RE0LA38",
         "title": "Comment l'IA va changer votre vie professionnelle d'ici 2032 (spécial 25-35 ans)",
@@ -1396,18 +1468,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "kmcJc9GLEJI",
-        "videoId": "kmcJc9GLEJI",
-        "title": "Avant de reposer une seule question à Claude, fais ces 5 réglages !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=kmcJc9GLEJI",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Avant de reposer une seule question à Claude, fais ces 5 réglages !...",
-        "isShort": false
-    },
-    {
         "id": "ubEt43SOYzw",
         "videoId": "ubEt43SOYzw",
         "title": "AirDrop entre ton iPhone et ton PC Windows, gratuitement",
@@ -1417,18 +1477,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=ubEt43SOYzw",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : AirDrop entre ton iPhone et ton PC Windows, gratuitement...",
-        "isShort": false
-    },
-    {
-        "id": "bvdl5B3egqY",
-        "videoId": "bvdl5B3egqY",
-        "title": "Rush brut vs monté par Claude Opus 5.5",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=bvdl5B3egqY",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Rush brut vs monté par Claude Opus 5.5...",
         "isShort": false
     },
     {
@@ -1864,30 +1912,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "uCK24cAakAY",
-        "videoId": "uCK24cAakAY",
-        "title": "Comment donner une (vraie) mémoire à son IA ?",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=uCK24cAakAY",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Comment donner une (vraie) mémoire à son IA ?...",
-        "isShort": false
-    },
-    {
-        "id": "WrN-8ctiZEI",
-        "videoId": "WrN-8ctiZEI",
-        "title": "Atoms Race Mode : J’ai testé 4 modèles IA pour créer le MÊME site web",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=WrN-8ctiZEI",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : Atoms Race Mode : J’ai testé 4 modèles IA pour créer le MÊME site web...",
-        "isShort": false
-    },
-    {
         "id": "GNn4lM-74QY",
         "videoId": "GNn4lM-74QY",
         "title": "J'ai Construit mon Propre JARVIS avec Claude Code (il m'appelle) !",
@@ -1897,18 +1921,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=GNn4lM-74QY",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Aurélien Fagioli : J'ai Construit mon Propre JARVIS avec Claude Code (il m'appelle) !...",
-        "isShort": false
-    },
-    {
-        "id": "qq_qUvCzAMM",
-        "videoId": "qq_qUvCzAMM",
-        "title": "Arrête les prompts. Passe aux Skills !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=qq_qUvCzAMM",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Arrête les prompts. Passe aux Skills !...",
         "isShort": false
     },
     {
@@ -2149,18 +2161,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=4TbWuUdTIB0",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : J'ai laissé ChatGPT contrôler mon ordi ! #ChatGPT #IntelligenceArtificielle #AgentsIA...",
-        "isShort": false
-    },
-    {
-        "id": "-Y9jcGqbYos",
-        "videoId": "-Y9jcGqbYos",
-        "title": "L'erreur à ne pas faire sur Claude IA ! #claude #claudeia #claudecode",
-        "author": "Ludo Salenne",
-        "source": "@LudovicSalenne",
-        "date": "2026-11-12",
-        "url": "https://www.youtube.com/watch?v=-Y9jcGqbYos",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Ludo Salenne : L'erreur à ne pas faire sur Claude IA ! #claude #claudeia #claudecode...",
         "isShort": false
     },
     {
