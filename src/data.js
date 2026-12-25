@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-24T13:12:47.416Z
+// Fichier généré automatiquement le 2026-12-25T13:03:00.868Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "1:12:47 PM 12/24/2026";
+export const lastUpdate = "1:03:00 PM 12/25/2026";
 
 export const sources = [
     {
@@ -172,15 +172,75 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "qyaa-Ag9hgE",
+        "videoId": "qyaa-Ag9hgE",
+        "title": "Ce skill Claude permet de construire un vrai moteur en 3D !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=qyaa-Ag9hgE",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Ce skill Claude permet de construire un vrai moteur en 3D !...",
+        "isShort": false
+    },
+    {
+        "id": "KBF_-YiG6TM",
+        "videoId": "KBF_-YiG6TM",
+        "title": "Un agent Claude dont le rôle est de te trouver des clients !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=KBF_-YiG6TM",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Un agent Claude dont le rôle est de te trouver des clients !...",
+        "isShort": false
+    },
+    {
+        "id": "8vJPBNZFcsQ",
+        "videoId": "8vJPBNZFcsQ",
+        "title": "2 skills Claude pour retrouver tes ancêtres !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=8vJPBNZFcsQ",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : 2 skills Claude pour retrouver tes ancêtres !...",
+        "isShort": false
+    },
+    {
+        "id": "DNjPm2-XJaA",
+        "videoId": "DNjPm2-XJaA",
+        "title": "Comment Créer des Pubs Ultra-Réalistes avec Muse Video 2 (Méthode Complète)",
+        "author": "Lucas Reverdy",
+        "source": "@reverdybusiness",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=DNjPm2-XJaA",
+        "category": "Business & Monétisation IA",
+        "summary": "Nouveauté de Lucas Reverdy : Comment Créer des Pubs Ultra-Réalistes avec Muse Video 2 (Méthode Complète)...",
+        "isShort": false
+    },
+    {
+        "id": "iw-RusOnEWE",
+        "videoId": "iw-RusOnEWE",
+        "title": "La commande à relire avant de dire oui #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-25",
+        "url": "https://www.youtube.com/watch?v=iw-RusOnEWE",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : La commande à relire avant de dire oui #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "4jN4KdmN9yA",
         "videoId": "4jN4KdmN9yA",
-        "title": "CLAUDE OPUS 5.6 peut presque TOUT faire",
+        "title": "CLAUDE OPUS 5.6 est BLUFFANT (je te montre tout)",
         "author": "Henri · ExplorIA",
         "source": "@HenriExplorIA",
         "date": "2026-12-24",
         "url": "https://www.youtube.com/watch?v=4jN4KdmN9yA",
         "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE OPUS 5.6 peut presque TOUT faire...",
+        "summary": "Nouveauté de Henri · ExplorIA : CLAUDE OPUS 5.6 est BLUFFANT (je te montre tout)...",
         "isShort": false
     },
     {
@@ -194,6 +254,54 @@ export const allVideos = [
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : 5 skills Claude pour gagner du temps au quotidien !...",
         "isShort": false
+    },
+    {
+        "id": "BUeSpHWBv_E",
+        "videoId": "BUeSpHWBv_E",
+        "title": "La Chine est en train de réinventer l'IA locale (Houmo M50)",
+        "author": "Nerdy Kings",
+        "source": "@NerdyKings",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=BUeSpHWBv_E",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Nerdy Kings : La Chine est en train de réinventer l'IA locale (Houmo M50)...",
+        "isShort": false
+    },
+    {
+        "id": "2AAovKgCYD4",
+        "videoId": "2AAovKgCYD4",
+        "title": "Claude peut maintenant écouter tes vidéos (des bruitages calés sur l'image)",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=2AAovKgCYD4",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Claude peut maintenant écouter tes vidéos (des bruitages calés sur l'image)...",
+        "isShort": false
+    },
+    {
+        "id": "gmbOT4iDYJA",
+        "videoId": "gmbOT4iDYJA",
+        "title": "Comment Claude devine le mot suivant #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=gmbOT4iDYJA",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Comment Claude devine le mot suivant #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "SGGOUcyDjSY",
+        "videoId": "SGGOUcyDjSY",
+        "title": "Sellbird, l'agent Claude qui te trouve des clients #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-24",
+        "url": "https://www.youtube.com/watch?v=SGGOUcyDjSY",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Sellbird, l'agent Claude qui te trouve des clients #Shorts...",
+        "isShort": true
     },
     {
         "id": "5uh7o7WBlDc",
@@ -482,42 +590,6 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Claude Opus 5.6 : tout ce que tu DOIS savoir...",
         "isShort": false
-    },
-    {
-        "id": "GUtV99KoaOs",
-        "videoId": "GUtV99KoaOs",
-        "title": "Elle n'existe pas : Muse 2, la nouvelle IA vidéo de Meta #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=GUtV99KoaOs",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Elle n'existe pas : Muse 2, la nouvelle IA vidéo de Meta #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "9BrCJ8ZHB4w",
-        "videoId": "9BrCJ8ZHB4w",
-        "title": "ChatGPT déplie une feuille froissée sans la toucher #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=9BrCJ8ZHB4w",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : ChatGPT déplie une feuille froissée sans la toucher #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "n0ySnS18TgQ",
-        "videoId": "n0ySnS18TgQ",
-        "title": "Les stats d'un club pro pour un match amateur #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-22",
-        "url": "https://www.youtube.com/watch?v=n0ySnS18TgQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Les stats d'un club pro pour un match amateur #Shorts...",
-        "isShort": true
     },
     {
         "id": "l3yrro5ExqA",
@@ -1384,30 +1456,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "6-1WQUSsH0c",
-        "videoId": "6-1WQUSsH0c",
-        "title": "15 skills essentiels à avoir dans Claude !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=6-1WQUSsH0c",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : 15 skills essentiels à avoir dans Claude !...",
-        "isShort": false
-    },
-    {
-        "id": "uEChQhMIgWE",
-        "videoId": "uEChQhMIgWE",
-        "title": "Claude vient de tuer ma modélisation 3D ?",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=uEChQhMIgWE",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Claude vient de tuer ma modélisation 3D ?...",
-        "isShort": false
-    },
-    {
         "id": "r89FVaFRlM0",
         "videoId": "r89FVaFRlM0",
         "title": "J'ai annulé 35 abonnements IA. Voici les 7 que je garde en 2027 !",
@@ -1465,18 +1513,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=jgVErdXn758",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Ce podcast a été monté par Claude (avant / après)...",
-        "isShort": false
-    },
-    {
-        "id": "ubEt43SOYzw",
-        "videoId": "ubEt43SOYzw",
-        "title": "AirDrop entre ton iPhone et ton PC Windows, gratuitement",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-12",
-        "url": "https://www.youtube.com/watch?v=ubEt43SOYzw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : AirDrop entre ton iPhone et ton PC Windows, gratuitement...",
         "isShort": false
     },
     {
@@ -1597,18 +1633,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=5ckJUlLK5og",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Ludo Salenne : Le piège des ROBOTS IA qu'on va TOUS vouloir CHEZ NOUS...",
-        "isShort": false
-    },
-    {
-        "id": "Q5_qrvXjLo8",
-        "videoId": "Q5_qrvXjLo8",
-        "title": "Les Skills : le guide pour aller plus vite !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-12-08",
-        "url": "https://www.youtube.com/watch?v=Q5_qrvXjLo8",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Les Skills : le guide pour aller plus vite !...",
         "isShort": false
     },
     {
@@ -1861,18 +1885,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=-GMiVwQNP-U",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : Une photo + un audio = une vidéo #actu...",
-        "isShort": false
-    },
-    {
-        "id": "cAIsJaQQQe4",
-        "videoId": "cAIsJaQQQe4",
-        "title": "L'auto-édition des poids : une nouvelle étape pour les LLM",
-        "author": "Nerdy Kings",
-        "source": "@NerdyKings",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=cAIsJaQQQe4",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Nerdy Kings : L'auto-édition des poids : une nouvelle étape pour les LLM...",
         "isShort": false
     },
     {
@@ -2305,42 +2317,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=N0hmPzVKwrk",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Ludovic Nédélec : Créer du contenu n’est pas le problème. C’est tout le reste....",
-        "isShort": false
-    },
-    {
-        "id": "qBCWE6EWTTk",
-        "videoId": "qBCWE6EWTTk",
-        "title": "DOMPTER son CERVEAU pour n'avoir PEUR de RIEN.",
-        "author": "Simon Music",
-        "source": "@Simon_bcome",
-        "date": "2026-10-25",
-        "url": "https://www.youtube.com/watch?v=qBCWE6EWTTk",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Simon Music : DOMPTER son CERVEAU pour n'avoir PEUR de RIEN....",
-        "isShort": false
-    },
-    {
-        "id": "sVul67gL1fk",
-        "videoId": "sVul67gL1fk",
-        "title": "Tout le monde parle des agents IA, personne ne comprend à quoi ils servent",
-        "author": "Yassine Sdiri",
-        "source": "@yassine-sdiri",
-        "date": "2026-10-25",
-        "url": "https://www.youtube.com/watch?v=sVul67gL1fk",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Yassine Sdiri : Tout le monde parle des agents IA, personne ne comprend à quoi ils servent...",
-        "isShort": false
-    },
-    {
-        "id": "c-ggN7Z5-vw",
-        "videoId": "c-ggN7Z5-vw",
-        "title": "Hermes Agent : Le Guide le plus Complet pour Débutants (No Code) !",
-        "author": "Aurélien Fagioli",
-        "source": "@AurelienAutomatisation",
-        "date": "2026-10-25",
-        "url": "https://www.youtube.com/watch?v=c-ggN7Z5-vw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Aurélien Fagioli : Hermes Agent : Le Guide le plus Complet pour Débutants (No Code) !...",
         "isShort": false
     }
 ];
