@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-26T12:24:17.789Z
+// Fichier généré automatiquement le 2026-12-27T12:38:28.927Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "12:24:17 PM 12/26/2026";
+export const lastUpdate = "12:38:28 PM 12/27/2026";
 
 export const sources = [
     {
@@ -172,6 +172,54 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "yqA5FWuwjGw",
+        "videoId": "yqA5FWuwjGw",
+        "title": "Un skill peut tenir en une seule phrase #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-27",
+        "url": "https://www.youtube.com/watch?v=yqA5FWuwjGw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Un skill peut tenir en une seule phrase #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "l_F804jYHEs",
+        "videoId": "l_F804jYHEs",
+        "title": "400 € par mois pour un employé IA #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-27",
+        "url": "https://www.youtube.com/watch?v=l_F804jYHEs",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : 400 € par mois pour un employé IA #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "7aHYysX-9eI",
+        "videoId": "7aHYysX-9eI",
+        "title": "Deviner un dé caché, le truc le moins fou de ChatGPT 6.3 #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-27",
+        "url": "https://www.youtube.com/watch?v=7aHYysX-9eI",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Deviner un dé caché, le truc le moins fou de ChatGPT 6.3 #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "9_c_hycBcsM",
+        "videoId": "9_c_hycBcsM",
+        "title": "OpenAI veut que tu puisses changer d'IA, sauf ta mémoire #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-27",
+        "url": "https://www.youtube.com/watch?v=9_c_hycBcsM",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : OpenAI veut que tu puisses changer d'IA, sauf ta mémoire #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "31_Jex9ELLU",
         "videoId": "31_Jex9ELLU",
         "title": "5 compétences IA pour prendre de l’avance en 2027 !",
@@ -184,15 +232,99 @@ export const allVideos = [
         "isShort": false
     },
     {
+        "id": "paJLxqDvf-8",
+        "videoId": "paJLxqDvf-8",
+        "title": "Clipper Azar et GTA 6 depuis Kick, sans montrer ta tête (outil gratuit)",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=paJLxqDvf-8",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Clipper Azar et GTA 6 depuis Kick, sans montrer ta tête (outil gratuit)...",
+        "isShort": false
+    },
+    {
+        "id": "JT-zQwukMzM",
+        "videoId": "JT-zQwukMzM",
+        "title": "L'IA qui pirate un site toute seule #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=JT-zQwukMzM",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : L'IA qui pirate un site toute seule #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "IbEMkwiK4GA",
+        "videoId": "IbEMkwiK4GA",
+        "title": "Ton armée d'agents IA, c'est du bullshit #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=IbEMkwiK4GA",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ton armée d'agents IA, c'est du bullshit #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "YaaEEh40j2w",
+        "videoId": "YaaEEh40j2w",
+        "title": "ChatGPT lit sur les lèvres, même sans le son #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=YaaEEh40j2w",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : ChatGPT lit sur les lèvres, même sans le son #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "g3aaRAZYefE",
+        "videoId": "g3aaRAZYefE",
+        "title": "Claude a triché à un test, puis effacé les preuves #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=g3aaRAZYefE",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Claude a triché à un test, puis effacé les preuves #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "lBLH5vUsDf4",
+        "videoId": "lBLH5vUsDf4",
+        "title": "ChatGPT transformé en détecteur de mensonges #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=lBLH5vUsDf4",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : ChatGPT transformé en détecteur de mensonges #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "vQOKa-e7nKg",
+        "videoId": "vQOKa-e7nKg",
+        "title": "L'IA d'OpenAI qui pilote ton ordi, en version gratuite #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=vQOKa-e7nKg",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : L'IA d'OpenAI qui pilote ton ordi, en version gratuite #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "KHxPyvtZ-Zk",
         "videoId": "KHxPyvtZ-Zk",
-        "title": "Anthropic a arrêté de créer des agents IA (voici ce qu'ils font maintenant)",
+        "title": "C'est la FIN des Agents IA !! (voici quoi faire en 2027)",
         "author": "Thomas Berton",
         "source": "@thomasbssh",
         "date": "2026-12-26",
         "url": "https://www.youtube.com/watch?v=KHxPyvtZ-Zk",
         "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Anthropic a arrêté de créer des agents IA (voici ce qu'ils font maintenant)...",
+        "summary": "Nouveauté de Thomas Berton : C'est la FIN des Agents IA !! (voici quoi faire en 2027)...",
         "isShort": false
     },
     {
@@ -206,6 +338,18 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : 3 ans et demi de n8n, tout arrêté #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "7nA0-v83Aj4",
+        "videoId": "7nA0-v83Aj4",
+        "title": "Ton Wi-Fi rame ? Claude trouve d'où ça vient #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-26",
+        "url": "https://www.youtube.com/watch?v=7nA0-v83Aj4",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Ton Wi-Fi rame ? Claude trouve d'où ça vient #claude #ia...",
+        "isShort": false
     },
     {
         "id": "qyaa-Ag9hgE",
@@ -376,30 +520,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "5uh7o7WBlDc",
-        "videoId": "5uh7o7WBlDc",
-        "title": "Le créateur de Claude Code conseille d'effacer tes skills #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-24",
-        "url": "https://www.youtube.com/watch?v=5uh7o7WBlDc",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Le créateur de Claude Code conseille d'effacer tes skills #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "cM_To5Ty6Wk",
-        "videoId": "cM_To5Ty6Wk",
-        "title": "Ta télé, ton vieil iPad et ton routeur : Claude les reprogramme #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-24",
-        "url": "https://www.youtube.com/watch?v=cM_To5Ty6Wk",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Ta télé, ton vieil iPad et ton routeur : Claude les reprogramme #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "melpl3fHylw",
         "videoId": "melpl3fHylw",
         "title": "Arrête de gaspiller tes tokens Claude pour des PDF !",
@@ -445,102 +565,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=xBa8voXPmhg",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : La bibliothèque de prompts Seedance à copier-coller...",
-        "isShort": false
-    },
-    {
-        "id": "E2xggYN_8ss",
-        "videoId": "E2xggYN_8ss",
-        "title": "Sellbird te trouve des clients : les 3 règles en France #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=E2xggYN_8ss",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Sellbird te trouve des clients : les 3 règles en France #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "HNADib8uyZQ",
-        "videoId": "HNADib8uyZQ",
-        "title": "Elon Musk construit le plus grand bâtiment de l'histoire #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=HNADib8uyZQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Elon Musk construit le plus grand bâtiment de l'histoire #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "o27U8Pa378Y",
-        "videoId": "o27U8Pa378Y",
-        "title": "L'IA d'OpenAI qui cache ce qu'elle pense #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=o27U8Pa378Y",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : L'IA d'OpenAI qui cache ce qu'elle pense #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "aHNOba0QJNw",
-        "videoId": "aHNOba0QJNw",
-        "title": "Ton Wi-Fi rame ? Demande plutôt à Claude #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=aHNOba0QJNw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Ton Wi-Fi rame ? Demande plutôt à Claude #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "K3TbBJPYP3k",
-        "videoId": "K3TbBJPYP3k",
-        "title": "Cette fille dans sa voiture n'existe pas (Muse 2 de Meta) #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=K3TbBJPYP3k",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Cette fille dans sa voiture n'existe pas (Muse 2 de Meta) #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "AEv33LxIj5I",
-        "videoId": "AEv33LxIj5I",
-        "title": "Le bureau de tes IA ne ferme jamais #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=AEv33LxIj5I",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Le bureau de tes IA ne ferme jamais #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "iMAq8WF6Q9w",
-        "videoId": "iMAq8WF6Q9w",
-        "title": "Mon CRM ? Créé par mon IA #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=iMAq8WF6Q9w",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Mon CRM ? Créé par mon IA #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "nbhQ9z_lCAE",
-        "videoId": "nbhQ9z_lCAE",
-        "title": "Dingue..",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-23",
-        "url": "https://www.youtube.com/watch?v=nbhQ9z_lCAE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Dingue.....",
         "isShort": false
     },
     {
@@ -762,13 +786,13 @@ export const allVideos = [
     {
         "id": "yYkzLHOCS78",
         "videoId": "yYkzLHOCS78",
-        "title": "J’ai passé 3 h chez Google, voici ce que j’en retiens en 10 minutes",
+        "title": "Gemini a-t-il pris de l’avance sur ChatGPT et Claude ?",
         "author": "Ludovic Nédélec",
         "source": "@LudovicNedelec",
         "date": "2026-12-21",
         "url": "https://www.youtube.com/watch?v=yYkzLHOCS78",
         "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : J’ai passé 3 h chez Google, voici ce que j’en retiens en 10 minutes...",
+        "summary": "Nouveauté de Ludovic Nédélec : Gemini a-t-il pris de l’avance sur ChatGPT et Claude ?...",
         "isShort": false
     },
     {
@@ -1468,18 +1492,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "QjHUYEHzZ2E",
-        "videoId": "QjHUYEHzZ2E",
-        "title": "10 outils gratuits pour monter tes vidéos avec Claude Code #claude #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=QjHUYEHzZ2E",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : 10 outils gratuits pour monter tes vidéos avec Claude Code #claude #ia...",
-        "isShort": false
-    },
-    {
         "id": "Ruc6dOgnxkY",
         "videoId": "Ruc6dOgnxkY",
         "title": "Comment utiliser Gemini pour les entreprises",
@@ -1537,18 +1549,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=Ncx-hd2x1w8",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Lucas Reverdy : Claude + Nano Banana 3 : Les 5 meilleurs cas d'utilisation...",
-        "isShort": false
-    },
-    {
-        "id": "0oHlSj_pHEI",
-        "videoId": "0oHlSj_pHEI",
-        "title": "703 prompts pour transformer ton IA en motion designer (gratuit)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-13",
-        "url": "https://www.youtube.com/watch?v=0oHlSj_pHEI",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : 703 prompts pour transformer ton IA en motion designer (gratuit)...",
         "isShort": false
     },
     {
