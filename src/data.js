@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-28T15:31:38.940Z
+// Fichier généré automatiquement le 2026-12-29T14:31:58.673Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "3:31:38 PM 12/28/2026";
+export const lastUpdate = "2:31:58 PM 12/29/2026";
 
 export const sources = [
     {
@@ -172,6 +172,30 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "2UkCndGdvd0",
+        "videoId": "2UkCndGdvd0",
+        "title": "Google Gemini, du script au montage en 4 étapes",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=2UkCndGdvd0",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Google Gemini, du script au montage en 4 étapes...",
+        "isShort": false
+    },
+    {
+        "id": "LjfKHhtCQLw",
+        "videoId": "LjfKHhtCQLw",
+        "title": "AIOS ou ChatGPT ? #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=LjfKHhtCQLw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : AIOS ou ChatGPT ? #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "U3OZhseChK8",
         "videoId": "U3OZhseChK8",
         "title": "Claude vient d’anéantir les applications payantes !",
@@ -196,6 +220,42 @@ export const allVideos = [
         "isShort": false
     },
     {
+        "id": "CgInnJb65PQ",
+        "videoId": "CgInnJb65PQ",
+        "title": "Anthropic offre 6 mois de Claude Ultra gratuitement",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=CgInnJb65PQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Anthropic offre 6 mois de Claude Ultra gratuitement...",
+        "isShort": false
+    },
+    {
+        "id": "L6m7rKOzA0s",
+        "videoId": "L6m7rKOzA0s",
+        "title": "Créer une application avec Claude. Voici les pièges à connaître",
+        "author": "Louis Graffeuil",
+        "source": "@LouisGraffeuil",
+        "date": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=L6m7rKOzA0s",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Louis Graffeuil : Créer une application avec Claude. Voici les pièges à connaître...",
+        "isShort": false
+    },
+    {
+        "id": "UM8jlhTfr8I",
+        "videoId": "UM8jlhTfr8I",
+        "title": "ChatGPT appelle la police sur le Père Noël #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=UM8jlhTfr8I",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : ChatGPT appelle la police sur le Père Noël #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "mh1SWPaax7I",
         "videoId": "mh1SWPaax7I",
         "title": "Ton Claude est bridé #Shorts",
@@ -218,6 +278,30 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Ce skill gratuit peut voler tes mots de passe #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "9eVqDR2GOUg",
+        "videoId": "9eVqDR2GOUg",
+        "title": "10 dépôts GitHub gratuits pour Claude en 2027 #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=9eVqDR2GOUg",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : 10 dépôts GitHub gratuits pour Claude en 2027 #claude #ia...",
+        "isShort": false
+    },
+    {
+        "id": "wVHpMGLf52k",
+        "videoId": "wVHpMGLf52k",
+        "title": "Votre métier va-t-il disparaître à cause de l'IA ?",
+        "author": "Ludovic Nédélec",
+        "source": "@LudovicNedelec",
+        "date": "2026-12-28",
+        "url": "https://www.youtube.com/watch?v=wVHpMGLf52k",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Ludovic Nédélec : Votre métier va-t-il disparaître à cause de l'IA ?...",
+        "isShort": false
     },
     {
         "id": "VYi28Ns-ym8",
@@ -421,30 +505,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=IbEMkwiK4GA",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : Ton armée d'agents IA, c'est du bullshit #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "YaaEEh40j2w",
-        "videoId": "YaaEEh40j2w",
-        "title": "ChatGPT lit sur les lèvres, même sans le son #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-26",
-        "url": "https://www.youtube.com/watch?v=YaaEEh40j2w",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : ChatGPT lit sur les lèvres, même sans le son #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "g3aaRAZYefE",
-        "videoId": "g3aaRAZYefE",
-        "title": "Claude a triché à un test, puis effacé les preuves #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-26",
-        "url": "https://www.youtube.com/watch?v=g3aaRAZYefE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Claude a triché à un test, puis effacé les preuves #Shorts...",
         "isShort": true
     },
     {
@@ -1444,18 +1504,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "Ns1kPS03gOU",
-        "videoId": "Ns1kPS03gOU",
-        "title": "Ton logo et ton kit de marque gratuits avec Claude #claude #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-15",
-        "url": "https://www.youtube.com/watch?v=Ns1kPS03gOU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Ton logo et ton kit de marque gratuits avec Claude #claude #ia...",
-        "isShort": false
-    },
-    {
         "id": "THW3Fd0HKl4",
         "videoId": "THW3Fd0HKl4",
         "title": "IA : Musk avait prévenu Obama",
@@ -1480,18 +1528,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "OxmZKMrGcmY",
-        "videoId": "OxmZKMrGcmY",
-        "title": "Les 7 IA que je vais utiliser en 2027 !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=OxmZKMrGcmY",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Les 7 IA que je vais utiliser en 2027 !...",
-        "isShort": false
-    },
-    {
         "id": "zBTnaShq2HE",
         "videoId": "zBTnaShq2HE",
         "title": "J’ai réuni 140 entrepreneurs dans une abbaye pour parler d’IA",
@@ -1513,18 +1549,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=aywMy_BTsFE",
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Le NOUVEAU DeepSeek = Claude 33x MOINS CHER 🐳 (TEST)...",
-        "isShort": false
-    },
-    {
-        "id": "SzFaaEXBP-M",
-        "videoId": "SzFaaEXBP-M",
-        "title": "L'alternative GRATUITE à IDM (Mister Download Manager)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=SzFaaEXBP-M",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : L'alternative GRATUITE à IDM (Mister Download Manager)...",
         "isShort": false
     },
     {
@@ -2305,18 +2329,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=rjHf_t5qkt4",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Simon Music : Livrer un outil IA à 5 000 € à une PME avec Claude Code (De A à Z)...",
-        "isShort": false
-    },
-    {
-        "id": "ybD-stQoHNw",
-        "videoId": "ybD-stQoHNw",
-        "title": "Kling 4.0 écrase toutes les autres IA vidéo ?",
-        "author": "Ludovic Nédélec",
-        "source": "@LudovicNedelec",
-        "date": "2026-10-29",
-        "url": "https://www.youtube.com/watch?v=ybD-stQoHNw",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Kling 4.0 écrase toutes les autres IA vidéo ?...",
         "isShort": false
     }
 ];
