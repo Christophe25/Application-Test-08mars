@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2026-12-29T14:31:58.673Z
+// Fichier généré automatiquement le 2026-12-30T13:39:09.993Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "2:31:58 PM 12/29/2026";
+export const lastUpdate = "1:39:09 PM 12/30/2026";
 
 export const sources = [
     {
@@ -172,6 +172,66 @@ export const themes = [
 
 export const allVideos = [
     {
+        "id": "Ni1ZIA0cMCo",
+        "videoId": "Ni1ZIA0cMCo",
+        "title": "Claude écrit comme un humain !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=Ni1ZIA0cMCo",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Claude écrit comme un humain !...",
+        "isShort": false
+    },
+    {
+        "id": "4xvIjhHE5C4",
+        "videoId": "4xvIjhHE5C4",
+        "title": "J'ai donné le même PROMPT à Claude Opus 5.6 et GPT-6.3 Astra. Lequel GARDER en 2027 ?",
+        "author": "Louis Graffeuil",
+        "source": "@LouisGraffeuil",
+        "date": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=4xvIjhHE5C4",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Louis Graffeuil : J'ai donné le même PROMPT à Claude Opus 5.6 et GPT-6.3 Astra. Lequel GARDER en 2027 ?...",
+        "isShort": false
+    },
+    {
+        "id": "tssVGiSDZIw",
+        "videoId": "tssVGiSDZIw",
+        "title": "15 utilisations INSOLITES de Claude que tu dois connaître en 2027",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=tssVGiSDZIw",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : 15 utilisations INSOLITES de Claude que tu dois connaître en 2027...",
+        "isShort": false
+    },
+    {
+        "id": "Lyoaw_etHBQ",
+        "videoId": "Lyoaw_etHBQ",
+        "title": "Je n'ouvre plus Claude #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-30",
+        "url": "https://www.youtube.com/watch?v=Lyoaw_etHBQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Je n'ouvre plus Claude #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "vGW1lYDCNBY",
+        "videoId": "vGW1lYDCNBY",
+        "title": "Quelqu'un vient de sortir un CapCut gratuit !",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=vGW1lYDCNBY",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Quelqu'un vient de sortir un CapCut gratuit !...",
+        "isShort": false
+    },
+    {
         "id": "2UkCndGdvd0",
         "videoId": "2UkCndGdvd0",
         "title": "Google Gemini, du script au montage en 4 étapes",
@@ -184,6 +244,30 @@ export const allVideos = [
         "isShort": false
     },
     {
+        "id": "ys2ldHF-WOQ",
+        "videoId": "ys2ldHF-WOQ",
+        "title": "Claude Desktop cachait un module : ce qu'on sait",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=ys2ldHF-WOQ",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Claude Desktop cachait un module : ce qu'on sait...",
+        "isShort": false
+    },
+    {
+        "id": "XakOoJ9HowU",
+        "videoId": "XakOoJ9HowU",
+        "title": "17 IA d'OpenAI se sont mariées entre elles #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=XakOoJ9HowU",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : 17 IA d'OpenAI se sont mariées entre elles #Shorts...",
+        "isShort": true
+    },
+    {
         "id": "LjfKHhtCQLw",
         "videoId": "LjfKHhtCQLw",
         "title": "AIOS ou ChatGPT ? #Shorts",
@@ -194,6 +278,30 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de Thomas Berton : AIOS ou ChatGPT ? #Shorts...",
         "isShort": true
+    },
+    {
+        "id": "d5Mb-m8uCmc",
+        "videoId": "d5Mb-m8uCmc",
+        "title": "J'ai créé un ANIMÉ avec ChatGPT (et c'est très SIMPLE)",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=d5Mb-m8uCmc",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : J'ai créé un ANIMÉ avec ChatGPT (et c'est très SIMPLE)...",
+        "isShort": false
+    },
+    {
+        "id": "aTSIOqsQZ9A",
+        "videoId": "aTSIOqsQZ9A",
+        "title": "Crée ton propre anime avec Claude, sans dessiner #claude #ia",
+        "author": "Baptiste Simard - IA",
+        "source": "@BaptIA",
+        "date": "2026-12-29",
+        "url": "https://www.youtube.com/watch?v=aTSIOqsQZ9A",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Baptiste Simard - IA : Crée ton propre anime avec Claude, sans dessiner #claude #ia...",
+        "isShort": false
     },
     {
         "id": "U3OZhseChK8",
@@ -448,18 +556,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "9_c_hycBcsM",
-        "videoId": "9_c_hycBcsM",
-        "title": "OpenAI veut que tu puisses changer d'IA, sauf ta mémoire #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-27",
-        "url": "https://www.youtube.com/watch?v=9_c_hycBcsM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : OpenAI veut que tu puisses changer d'IA, sauf ta mémoire #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "31_Jex9ELLU",
         "videoId": "31_Jex9ELLU",
         "title": "5 compétences IA pour prendre de l’avance en 2027 !",
@@ -482,30 +578,6 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Clipper Azar et GTA 6 depuis Kick, sans montrer ta tête (outil gratuit)...",
         "isShort": false
-    },
-    {
-        "id": "JT-zQwukMzM",
-        "videoId": "JT-zQwukMzM",
-        "title": "L'IA qui pirate un site toute seule #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-26",
-        "url": "https://www.youtube.com/watch?v=JT-zQwukMzM",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : L'IA qui pirate un site toute seule #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "IbEMkwiK4GA",
-        "videoId": "IbEMkwiK4GA",
-        "title": "Ton armée d'agents IA, c'est du bullshit #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-26",
-        "url": "https://www.youtube.com/watch?v=IbEMkwiK4GA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Ton armée d'agents IA, c'est du bullshit #Shorts...",
-        "isShort": true
     },
     {
         "id": "7nA0-v83Aj4",
@@ -1384,18 +1456,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "xh8rswDCwDA",
-        "videoId": "xh8rswDCwDA",
-        "title": "Nano Banana 3 + Claude = un site en 3D #claude #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-16",
-        "url": "https://www.youtube.com/watch?v=xh8rswDCwDA",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Nano Banana 3 + Claude = un site en 3D #claude #ia...",
-        "isShort": false
-    },
-    {
         "id": "PLtaLHJSWvk",
         "videoId": "PLtaLHJSWvk",
         "title": "ChatGPT pilote votre Mac à la voix",
@@ -1468,18 +1528,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "xUt1uDMahSQ",
-        "videoId": "xUt1uDMahSQ",
-        "title": "Microsoft Autopilot va tout changer !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-12-15",
-        "url": "https://www.youtube.com/watch?v=xUt1uDMahSQ",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Microsoft Autopilot va tout changer !...",
-        "isShort": false
-    },
-    {
         "id": "UbsKvkQaKJo",
         "videoId": "UbsKvkQaKJo",
         "title": "Créer son propre Jarvis : LLM local, Claude Code et Fish Audio",
@@ -1489,18 +1537,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=UbsKvkQaKJo",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : Créer son propre Jarvis : LLM local, Claude Code et Fish Audio...",
-        "isShort": false
-    },
-    {
-        "id": "hfOihGAUnQs",
-        "videoId": "hfOihGAUnQs",
-        "title": "Strata : Claude Code sur tes dossiers clients, en local #claude #ia",
-        "author": "Baptiste Simard - IA",
-        "source": "@BaptIA",
-        "date": "2026-12-15",
-        "url": "https://www.youtube.com/watch?v=hfOihGAUnQs",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Baptiste Simard - IA : Strata : Claude Code sur tes dossiers clients, en local #claude #ia...",
         "isShort": false
     },
     {
@@ -1516,18 +1552,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "jMF2_flGzNc",
-        "videoId": "jMF2_flGzNc",
-        "title": "Google vient de dépasser Claude !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=jMF2_flGzNc",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Google vient de dépasser Claude !...",
-        "isShort": false
-    },
-    {
         "id": "zBTnaShq2HE",
         "videoId": "zBTnaShq2HE",
         "title": "J’ai réuni 140 entrepreneurs dans une abbaye pour parler d’IA",
@@ -1537,18 +1561,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=zBTnaShq2HE",
         "category": "Productivité & Second Cerveau",
         "summary": "Nouveauté de Eliott Meunier : J’ai réuni 140 entrepreneurs dans une abbaye pour parler d’IA...",
-        "isShort": false
-    },
-    {
-        "id": "aywMy_BTsFE",
-        "videoId": "aywMy_BTsFE",
-        "title": "Le NOUVEAU DeepSeek = Claude 33x MOINS CHER 🐳 (TEST)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-14",
-        "url": "https://www.youtube.com/watch?v=aywMy_BTsFE",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Le NOUVEAU DeepSeek = Claude 33x MOINS CHER 🐳 (TEST)...",
         "isShort": false
     },
     {
