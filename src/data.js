@@ -1,7 +1,7 @@
-// Fichier généré automatiquement le 2027-01-01T14:29:43.911Z
+// Fichier généré automatiquement le 2027-01-02T13:00:46.483Z
 // Ne pas modifier manuellement
 
-export const lastUpdate = "2:29:43 PM 1/1/2027";
+export const lastUpdate = "1:00:46 PM 1/2/2027";
 
 export const sources = [
     {
@@ -171,6 +171,150 @@ export const themes = [
 ];
 
 export const allVideos = [
+    {
+        "id": "WGQNMlO7G0A",
+        "videoId": "WGQNMlO7G0A",
+        "title": "Intègre le TOP 1% des utilisateurs de Claude !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2027-01-02",
+        "url": "https://www.youtube.com/watch?v=WGQNMlO7G0A",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Intègre le TOP 1% des utilisateurs de Claude !...",
+        "isShort": false
+    },
+    {
+        "id": "WcWKjn8FK5k",
+        "videoId": "WcWKjn8FK5k",
+        "title": "Ta seule bonne résolution pour 2027 #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-02",
+        "url": "https://www.youtube.com/watch?v=WcWKjn8FK5k",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ta seule bonne résolution pour 2027 #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "u72zxZJcDWk",
+        "videoId": "u72zxZJcDWk",
+        "title": "Ce cardiologue a codé un cœur en 3D avec Claude Code #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-02",
+        "url": "https://www.youtube.com/watch?v=u72zxZJcDWk",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Ce cardiologue a codé un cœur en 3D avec Claude Code #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "z8TJY9Rs4Jw",
+        "videoId": "z8TJY9Rs4Jw",
+        "title": "En janvier, Claude dessinait un pélican à vélo avec les pattes dans tous les sens.",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=z8TJY9Rs4Jw",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : En janvier, Claude dessinait un pélican à vélo avec les pattes dans tous les sens....",
+        "isShort": false
+    },
+    {
+        "id": "-IXIqYGbChQ",
+        "videoId": "-IXIqYGbChQ",
+        "title": "Avant de te lancer avec le nouveau Opus 5.6, colle cette ligne dans ton Claude.",
+        "author": "Henri · ExplorIA",
+        "source": "@HenriExplorIA",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=-IXIqYGbChQ",
+        "category": "Outils & Modèles IA",
+        "summary": "Nouveauté de Henri · ExplorIA : Avant de te lancer avec le nouveau Opus 5.6, colle cette ligne dans ton Claude....",
+        "isShort": false
+    },
+    {
+        "id": "SR4RxmYUPg0",
+        "videoId": "SR4RxmYUPg0",
+        "title": "Cette vidéo sur Claude devrait être obligatoire pour l'utiliser !",
+        "author": "Elliott Pierret",
+        "source": "@elliottpierret",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=SR4RxmYUPg0",
+        "category": "Vibe Coding & Dev IA",
+        "summary": "Nouveauté de Elliott Pierret : Cette vidéo sur Claude devrait être obligatoire pour l'utiliser !...",
+        "isShort": false
+    },
+    {
+        "id": "ggfVbUWB5PY",
+        "videoId": "ggfVbUWB5PY",
+        "title": "Mistral devait être le ChatGPT français. Que s’est-il passé ?",
+        "author": "Eliott Meunier",
+        "source": "@EliottMeunier",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=ggfVbUWB5PY",
+        "category": "Productivité & Second Cerveau",
+        "summary": "Nouveauté de Eliott Meunier : Mistral devait être le ChatGPT français. Que s’est-il passé ?...",
+        "isShort": false
+    },
+    {
+        "id": "tzDsv8KcIck",
+        "videoId": "tzDsv8KcIck",
+        "title": "Le vol qui a rendu la Joconde célèbre",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=tzDsv8KcIck",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Le vol qui a rendu la Joconde célèbre...",
+        "isShort": false
+    },
+    {
+        "id": "_J1xkd7uuik",
+        "videoId": "_J1xkd7uuik",
+        "title": "Payé pour clipper des streams : mon outil gratuit le fait pour toi",
+        "author": "iAlan",
+        "source": "@iAlan_automatise",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=_J1xkd7uuik",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de iAlan : Payé pour clipper des streams : mon outil gratuit le fait pour toi...",
+        "isShort": false
+    },
+    {
+        "id": "NQCZBxxjub0",
+        "videoId": "NQCZBxxjub0",
+        "title": "ManyChat à 135 € par mois, refait gratuitement #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=NQCZBxxjub0",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : ManyChat à 135 € par mois, refait gratuitement #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "2-V6uTTFoOg",
+        "videoId": "2-V6uTTFoOg",
+        "title": "Un seul client rembourse ta formation #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=2-V6uTTFoOg",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : Un seul client rembourse ta formation #Shorts...",
+        "isShort": true
+    },
+    {
+        "id": "Q0nk8UybUB8",
+        "videoId": "Q0nk8UybUB8",
+        "title": "50 € et Claude Code dans sa BMW de 2001 #Shorts",
+        "author": "Thomas Berton",
+        "source": "@thomasbssh",
+        "date": "2027-01-01",
+        "url": "https://www.youtube.com/watch?v=Q0nk8UybUB8",
+        "category": "Agents & Automatisation",
+        "summary": "Nouveauté de Thomas Berton : 50 € et Claude Code dans sa BMW de 2001 #Shorts...",
+        "isShort": true
+    },
     {
         "id": "BSox6KBmoME",
         "videoId": "BSox6KBmoME",
@@ -412,30 +556,6 @@ export const allVideos = [
         "isShort": true
     },
     {
-        "id": "tssVGiSDZIw",
-        "videoId": "tssVGiSDZIw",
-        "title": "15 projets de DINGUES que Claude Code peut faire en 2027",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-30",
-        "url": "https://www.youtube.com/watch?v=tssVGiSDZIw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : 15 projets de DINGUES que Claude Code peut faire en 2027...",
-        "isShort": false
-    },
-    {
-        "id": "Lyoaw_etHBQ",
-        "videoId": "Lyoaw_etHBQ",
-        "title": "Je n'ouvre plus Claude #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-30",
-        "url": "https://www.youtube.com/watch?v=Lyoaw_etHBQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : Je n'ouvre plus Claude #Shorts...",
-        "isShort": true
-    },
-    {
         "id": "0ldE8Adumns",
         "videoId": "0ldE8Adumns",
         "title": "L'Histoire FOLLE de l'IA (1774 - 2100)",
@@ -482,30 +602,6 @@ export const allVideos = [
         "category": "Agents & Automatisation",
         "summary": "Nouveauté de iAlan : Claude Desktop cachait un module : ce qu'on sait...",
         "isShort": false
-    },
-    {
-        "id": "XakOoJ9HowU",
-        "videoId": "XakOoJ9HowU",
-        "title": "17 IA d'OpenAI se sont mariées entre elles #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-29",
-        "url": "https://www.youtube.com/watch?v=XakOoJ9HowU",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : 17 IA d'OpenAI se sont mariées entre elles #Shorts...",
-        "isShort": true
-    },
-    {
-        "id": "LjfKHhtCQLw",
-        "videoId": "LjfKHhtCQLw",
-        "title": "AIOS ou ChatGPT ? #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-29",
-        "url": "https://www.youtube.com/watch?v=LjfKHhtCQLw",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : AIOS ou ChatGPT ? #Shorts...",
-        "isShort": true
     },
     {
         "id": "d5Mb-m8uCmc",
@@ -578,18 +674,6 @@ export const allVideos = [
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Louis Graffeuil : Créer une application avec Claude. Voici les pièges à connaître...",
         "isShort": false
-    },
-    {
-        "id": "UM8jlhTfr8I",
-        "videoId": "UM8jlhTfr8I",
-        "title": "ChatGPT appelle la police sur le Père Noël #Shorts",
-        "author": "Thomas Berton",
-        "source": "@thomasbssh",
-        "date": "2026-12-28",
-        "url": "https://www.youtube.com/watch?v=UM8jlhTfr8I",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de Thomas Berton : ChatGPT appelle la police sur le Père Noël #Shorts...",
-        "isShort": true
     },
     {
         "id": "9eVqDR2GOUg",
@@ -1192,30 +1276,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "dSbqDfApyJM",
-        "videoId": "dSbqDfApyJM",
-        "title": "10/10 des meilleurs skills Claude mais ils deviennent de plus en plus illégaux !",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-19",
-        "url": "https://www.youtube.com/watch?v=dSbqDfApyJM",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : 10/10 des meilleurs skills Claude mais ils deviennent de plus en plus illégaux !...",
-        "isShort": false
-    },
-    {
-        "id": "g2lkrp3Vtg4",
-        "videoId": "g2lkrp3Vtg4",
-        "title": "Tu peux maintenant contrôler ton Mac à la voix, avec une app gratuite.",
-        "author": "Henri · ExplorIA",
-        "source": "@HenriExplorIA",
-        "date": "2026-12-19",
-        "url": "https://www.youtube.com/watch?v=g2lkrp3Vtg4",
-        "category": "Outils & Modèles IA",
-        "summary": "Nouveauté de Henri · ExplorIA : Tu peux maintenant contrôler ton Mac à la voix, avec une app gratuite....",
-        "isShort": false
-    },
-    {
         "id": "RzOS-MIE1lw",
         "videoId": "RzOS-MIE1lw",
         "title": "Génère un site web magnifique avec l'IA !",
@@ -1225,18 +1285,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=RzOS-MIE1lw",
         "category": "Vibe Coding & Dev IA",
         "summary": "Nouveauté de Elliott Pierret : Génère un site web magnifique avec l'IA !...",
-        "isShort": false
-    },
-    {
-        "id": "uA5d6AlNZHQ",
-        "videoId": "uA5d6AlNZHQ",
-        "title": "Un iPhone DANS ton terminal, piloté par ton IA",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-19",
-        "url": "https://www.youtube.com/watch?v=uA5d6AlNZHQ",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Un iPhone DANS ton terminal, piloté par ton IA...",
         "isShort": false
     },
     {
@@ -1276,18 +1324,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "zVMnPWPF5PA",
-        "videoId": "zVMnPWPF5PA",
-        "title": "5 IA que plus personne n'utilise !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-12-18",
-        "url": "https://www.youtube.com/watch?v=zVMnPWPF5PA",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : 5 IA que plus personne n'utilise !...",
-        "isShort": false
-    },
-    {
         "id": "X2w-u2YMHdw",
         "videoId": "X2w-u2YMHdw",
         "title": "Je crée l’assistant IA dont j’ai toujours rêvé (vlog)",
@@ -1309,18 +1345,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=QqDYSlD0DWM",
         "category": "Outils & Modèles IA",
         "summary": "Nouveauté de Nerdy Kings : DeepSeek V4.1 : tout va s'accélérer (Adieu Nvidia ?)...",
-        "isShort": false
-    },
-    {
-        "id": "A-jIj_9lBSc",
-        "videoId": "A-jIj_9lBSc",
-        "title": "Skydive d'OpenAI GRATUIT sur Windows (OPEN SOURCE)",
-        "author": "iAlan",
-        "source": "@iAlan_automatise",
-        "date": "2026-12-18",
-        "url": "https://www.youtube.com/watch?v=A-jIj_9lBSc",
-        "category": "Agents & Automatisation",
-        "summary": "Nouveauté de iAlan : Skydive d'OpenAI GRATUIT sur Windows (OPEN SOURCE)...",
         "isShort": false
     },
     {
@@ -1405,18 +1429,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=AVvRAJAvFAc",
         "category": "Actualités Tech",
         "summary": "Nouveauté de Renaud Dékode : Tesla : feu vert sous conditions...",
-        "isShort": false
-    },
-    {
-        "id": "3Yx3LbDolBA",
-        "videoId": "3Yx3LbDolBA",
-        "title": "Trie tous les documents de ton PC en 1 min !",
-        "author": "Elliott Pierret",
-        "source": "@elliottpierret",
-        "date": "2026-12-17",
-        "url": "https://www.youtube.com/watch?v=3Yx3LbDolBA",
-        "category": "Vibe Coding & Dev IA",
-        "summary": "Nouveauté de Elliott Pierret : Trie tous les documents de ton PC en 1 min !...",
         "isShort": false
     },
     {
@@ -1972,18 +1984,6 @@ export const allVideos = [
         "isShort": false
     },
     {
-        "id": "-GMiVwQNP-U",
-        "videoId": "-GMiVwQNP-U",
-        "title": "Une photo + un audio = une vidéo #actu",
-        "author": "Eliott Meunier",
-        "source": "@EliottMeunier",
-        "date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=-GMiVwQNP-U",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Eliott Meunier : Une photo + un audio = une vidéo #actu...",
-        "isShort": false
-    },
-    {
         "id": "BvyeRMQmOLM",
         "videoId": "BvyeRMQmOLM",
         "title": "Comment créer un Jeu COMPLET avec l'IA en 2027 (c'est choquant)",
@@ -2317,30 +2317,6 @@ export const allVideos = [
         "url": "https://www.youtube.com/watch?v=WMN1Ugsb15E",
         "category": "Business & Monétisation IA",
         "summary": "Nouveauté de Yassine Sdiri : Voici l’IA à Absolument Connaître en 2027 (personne n’en parle)...",
-        "isShort": false
-    },
-    {
-        "id": "KPmcL49NDgw",
-        "videoId": "KPmcL49NDgw",
-        "title": "Pourquoi l’IA vous épuise (au lieu de vous aider)",
-        "author": "Yassine Sdiri",
-        "source": "@yassine-sdiri",
-        "date": "2026-11-02",
-        "url": "https://www.youtube.com/watch?v=KPmcL49NDgw",
-        "category": "Business & Monétisation IA",
-        "summary": "Nouveauté de Yassine Sdiri : Pourquoi l’IA vous épuise (au lieu de vous aider)...",
-        "isShort": false
-    },
-    {
-        "id": "RWPl7MUbn38",
-        "videoId": "RWPl7MUbn38",
-        "title": "Vous utilisez NotebookLM à 20 % (cette extension débloque le reste)",
-        "author": "Ludovic Nédélec",
-        "source": "@LudovicNedelec",
-        "date": "2026-11-02",
-        "url": "https://www.youtube.com/watch?v=RWPl7MUbn38",
-        "category": "Productivité & Second Cerveau",
-        "summary": "Nouveauté de Ludovic Nédélec : Vous utilisez NotebookLM à 20 % (cette extension débloque le reste)...",
         "isShort": false
     }
 ];
